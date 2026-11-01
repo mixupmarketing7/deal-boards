@@ -1,4 +1,5 @@
-<!doctype html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Fleet Dashboard</title></head><body><title>Fleet Underwrite — Indianapolis</title>
+<!doctype html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Fleet Dashboard</title></head><body><!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Fleet Underwrite — Indianapolis</title>
 <style>
   :root {
     color-scheme: light;
@@ -121,22 +122,21 @@
 <div class="wrap">
   <header>
     <div class="eyebrow">Fleet Underwrite</div>
-    <h1>Indianapolis — Run 2026-10-25</h1>
+    <h1>Indianapolis — Run 2026-11-01</h1>
     <div class="meta">
-      <span class="chip">3 confirmed underwrites (1138 Harlan St, 35 N Euclid Ave, 4633 Shelbyville Rd) — all KILL at ask, all negative ROI; one (35 N Euclid) carries a conditional renegotiate path</span>
-      <span class="chip">Network policy this run: WebFetch and raw curl denied for every external host tested, including google.com, discord.com and fred.stlouisfed.org (not a site-specific block) — git/GitHub access worked fine. Every figure below is WebSearch-snippet sourced with a cited URL, never a direct page fetch</span>
-      <span class="chip">Off-market/distress sweep (Craigslist FSBO, DMD "Vacant to Vibrant" Tolemi land-bank map, GovEase sheriff + tax-sale lists, Auction.com, Hubzu) returned no usable rows via WebSearch again this run — hard gap, zero off-market candidates to weigh against the 3 listed-retail picks</span>
-      <span class="chip">FRED metro series (ACTLISCOU26900 / MEDLISPRI26900 / MEDDAYONMAR26900) not retrievable this run — WebFetch down; WebSearch found only partial/stale cached figures — hard gap, consistent with last week</span>
-      <span class="chip">Watchlist: 0/3 triggers fired; 1152 Churchman Ave still has no findable listing/parcel record (unresolved 2 runs running); 1138 Harlan St (block-test reference) was underwritten this week — KILL, reinforcing that the block does not support flip economics at retail prices</span>
-      <span class="chip">Discord post: BLOCKED — discord.com denied by this session's network policy, not a webhook-config issue. Not silently skipped; flagged here and in the run report.</span>
+      <span class="chip">3 confirmed underwrites (1420 N Denny St, 5915 E Shimer Ave, 3111 Station St) — all KILL at ask, ROI −42% to −55%, all red-teamed HIGH confidence. No listed-retail candidate this run clears the ≥20% target at any realistic price</span>
+      <span class="chip">Network policy this run: WebFetch denied (DNS-level) for every external host tested — redfin.com, zumper.com, fred.stlouisfed.org, mycarmelrealty.com, craigslist, tolemi.com, govease.com — third consecutive week of this restriction. WebSearch works fine and is the sole data source; every figure is WebSearch-snippet sourced with a cited URL, tagged CONFIRMED or SNIPPET-ONLY throughout</span>
+      <span class="chip">Off-market/distress sweep: Craigslist and Hubzu return zero hits via WebSearch (not indexed at all, separate from the DNS block); Tolemi land-bank map and GovEase both DNS-blocked. New finding: no evidence surfaced that Marion County Sheriff Sales actually run on GovEase — every GovEase+Marion-County search resolved to other states' Marion Counties; real Marion Co. sale lists appear to be distributed via pay.indy.gov, not web-indexed. Flagging the GovEase assumption in the standing brief as unconfirmed, not validated this run</span>
+      <span class="chip">Watchlist: 0/3 numeric triggers fired. 1152 Churchman Ave resolved after 2 runs stuck — active at $199,900 (cut from $209,900), judged not-near-land-value on a best-effort basis (no assessor parcel record found to confirm). 1138 Harlan St (block-test reference) has no findable active listing this run — status unknown</span>
+      <span class="chip">Genuine finding: under base-case assumptions, no purchase price (including $0) clears 20% ROI for 1420 N Denny St or 3111 Station St — this isn't a pricing problem, the rehab-to-ARV ratio itself is upside-down. 5915 E Shimer Ave is the one exception: a ~$5,000–$12,000 near-giveaway price mathematically clears the bar, 89–95% below the $109,000 ask</span>
     </div>
   </header>
 
   <div class="tiles">
-    <div class="tile"><div class="label">Underwritten</div><div class="value">3</div><div class="sub">Harlan St · Euclid Ave · Shelbyville Rd</div></div>
-    <div class="tile"><div class="label">Verdicts</div><div class="value crit">3 KILL</div><div class="sub">0 clean renegotiate · 0 survive · 1 conditional renegotiate path (Euclid, contingent on walkthrough)</div></div>
-    <div class="tile"><div class="label">Best ROI at ask</div><div class="value crit">−30.3%</div><div class="sub">4633 Shelbyville Rd — least-bad of three, still a hard kill</div></div>
-    <div class="tile"><div class="label">Base-case loss avoided</div><div class="value ok">≈ $307K</div><div class="sub">Sum of |spread| @ ask across all 3 confirmed underwrites</div></div>
+    <div class="tile"><div class="label">Underwritten</div><div class="value">3</div><div class="sub">Denny St · Shimer Ave · Station St</div></div>
+    <div class="tile"><div class="label">Verdicts</div><div class="value crit">3 KILL</div><div class="sub">0 renegotiate · 0 survive · all red-teamed HIGH confidence</div></div>
+    <div class="tile"><div class="label">Best ROI at ask</div><div class="value crit">−41.8%</div><div class="sub">1420 N Denny St — least-bad of three, still a hard kill</div></div>
+    <div class="tile"><div class="label">Base-case loss avoided</div><div class="value ok">≈ $257K</div><div class="sub">Sum of |spread| @ ask across all 3 confirmed underwrites</div></div>
   </div>
 
   <section>
@@ -148,42 +148,42 @@
         </tr></thead>
         <tbody>
           <tr>
-            <td class="txt">1</td><td class="txt">4633 Shelbyville Rd <span class="zip">46237 · 1955 ranch, 1,456sqft, bimodal zip (older ranch pocket vs. new-build subdivisions) — status unverified 5+ months</span></td>
-            <td>$189,900</td><td>$212,000</td><td>$68,750</td><td>$280,018</td>
-            <td class="neg">−$84,978</td><td class="neg">−30.3%</td><td class="neg">$71,883</td>
-            <td class="txt"><span class="pill conf">MED-HIGH</span></td><td class="txt"><span class="pill kill">✕ KILL</span></td>
+            <td class="txt">1</td><td class="txt">1420 N Denny St <span class="zip">46201 · 1941, 750sqft 2bd/1ba "fixer," 5 DOM per listing but an unreconciled snippet implies ~204 DOM</span></td>
+            <td>$59,900</td><td>$82,500</td><td>$59,375</td><td>$130,330</td>
+            <td class="neg">−$54,430</td><td class="neg">−41.8%</td><td class="neg">$0*</td>
+            <td class="txt"><span class="pill conf">HIGH</span></td><td class="txt"><span class="pill kill">✕ KILL</span></td>
           </tr>
           <tr>
-            <td class="txt">2</td><td class="txt">35 N Euclid Ave <span class="zip">46201 · 6bd/1ba 1910, 2,135sqft, 1-bath functional obsolescence, seller financing offered</span></td>
-            <td>$100,000</td><td>$185,000</td><td>$131,000</td><td>$249,360</td>
-            <td class="neg">−$79,160</td><td class="neg">−31.8%</td><td class="neg">$0–$70,000*</td>
-            <td class="txt"><span class="pill conf">MEDIUM</span></td><td class="txt"><span class="pill kill">✕ KILL*</span></td>
+            <td class="txt">2</td><td class="txt">5915 E Shimer Ave <span class="zip">46219 · 1949, 725sqft 2bd/1ba "investor special," 46 DOM; exact statistical twin 2 doors down unsold at 80 DOM</span></td>
+            <td>$109,000</td><td>$104,000</td><td>$66,625</td><td>$190,798</td>
+            <td class="neg">−$95,118</td><td class="neg">−49.9%</td><td class="neg">$0–$12,000**</td>
+            <td class="txt"><span class="pill conf">HIGH</span></td><td class="txt"><span class="pill kill">✕ KILL</span></td>
           </tr>
           <tr>
-            <td class="txt">3</td><td class="txt">1138 Harlan St <span class="zip">46203 · full gut, demo complete, 2,240sqft/1965, "Fountain Square adjacent" claim unverified</span></td>
-            <td>$211,000</td><td>$330,000</td><td>$197,500</td><td>$446,166</td>
-            <td class="neg">−$142,566</td><td class="neg">−32.0%</td><td class="neg">$33,500</td>
+            <td class="txt">3</td><td class="txt">3111 Station St <span class="zip">46218 · 1946, 776sqft 2bd/1ba estate sale, court-approval required; current ask unverified (task-given $100,000 vs. a stale $110,000 snapshot found this run)</span></td>
+            <td>$100,000</td><td>$95,000</td><td>$70,850</td><td>$194,366</td>
+            <td class="neg">−$106,966</td><td class="neg">−55.0%</td><td class="neg">$0***</td>
             <td class="txt"><span class="pill conf">HIGH</span></td><td class="txt"><span class="pill kill">✕ KILL</span></td>
           </tr>
         </tbody>
       </table>
     </div>
-    <p style="font-size:12.5px;color:var(--ink-2)">*35 N Euclid Ave: MAO is scenario-dependent — ≈$0 if a 2nd-bathroom addition proves necessary (primary scenario), ≈$69,000–$72,000 if a walkthrough confirms the seller's "nearly finished" claim and no bath addition is needed. Reported verdict is KILL at the $100,000 ask either way; a renegotiate path exists only below ~$65,000–$70,000, contingent on inspection.</p>
+    <p style="font-size:12.5px;color:var(--ink-2)">*1420 N Denny St: no price, including $0, clears 20% ROI under base-case rehab — best achievable at a free acquisition is +15.1% ROI. **5915 E Shimer Ave: the one property where a price exists that clears 20% ROI — but it's ~$5,000–$12,000, a 89–95% cut off ask that a seller at only 46 DOM has no evident reason to accept. ***3111 Station St: the 70%-rule term alone is already negative at a hypothetical $0 price; only a stacked-optimistic, contingency-waived scenario supports $40,000–$55,000, well outside what a supervised-probate court is likely to approve off even the stale $100K–$110K ask.</p>
   </section>
 
   <section>
-    <h2>Offer candidates — none clear the ≥20% ROI target, all three still worth a lowball at MAO</h2>
+    <h2>Offer candidates — none clear ≥20% ROI at ask; two offer longshot lowballs, one has no workable price</h2>
     <div class="offers">
       <table>
         <thead><tr><th class="txt">Address</th><th class="txt">Offer zone</th><th class="txt">MAO</th><th class="txt">Walk-away</th><th class="txt">Seller situation</th><th class="txt">Why they might transact</th></tr></thead>
         <tbody>
-          <tr><td class="txt">1138 Harlan St</td><td class="txt">$24,000–$33,500</td><td class="txt">$33,500</td><td class="txt">≈$47,000–$51,500</td><td class="txt">Investor-marketed full gut; demolition already sunk, no heat/cooling/appliances, as-is</td><td class="txt">Seller already committed to a flip exit (demo done) and gets zero utility from holding a gutted shell — but ask ($211,000) is ~6.3× MAO, so only pursue if a re-list or long sit drives the price down sharply</td></tr>
-          <tr><td class="txt">35 N Euclid Ave</td><td class="txt">$0–$70,000 (contingent on walkthrough)</td><td class="txt">≈$65,000–$70,000 (optimistic case)</td><td class="txt">≈$65,000</td><td class="txt">"Investor special," seller financing offered with 10% down, 1 bath for 6 bedrooms</td><td class="txt">Seller financing on an investor-targeted listing signals a prior failed sale at $100,000 — this seller may already be primed to deal well below ask; worth a walkthrough-contingent lowball near $65K before dismissing</td></tr>
-          <tr><td class="txt">4633 Shelbyville Rd</td><td class="txt">$61,000–$71,883</td><td class="txt">$71,883</td><td class="txt">≈$94,000</td><td class="txt">3 price cuts Apr–May 2026 (−9.5%), as-is, investor-friendly; listing status unverified for 5+ months</td><td class="txt">Multi-cut, stalling pattern reads as a grinding-toward-retail seller, not an acutely motivated one — weigh this as a genuine negative signal; only worth pursuing if the listing is confirmed still live and has sat long enough to soften further</td></tr>
+          <tr><td class="txt">5915 E Shimer Ave</td><td class="txt">$0–$12,000</td><td class="txt">≈$5,700 (20% ROI breakeven)</td><td class="txt">≈$12,400</td><td class="txt">On-market "investor special," 46 DOM, no price cuts yet — not an acutely distressed seller</td><td class="txt">No real motivation signal found yet; only worth a speculative lowball if DOM extends well past 90 days or a price cut appears. Flagging for next-run re-check rather than active pursuit today</td></tr>
+          <tr><td class="txt">1420 N Denny St</td><td class="txt">none that clears 20% ROI</td><td class="txt">$0 (best case at free acquisition: +15.1% ROI)</td><td class="txt">≈$9,267 (breakeven)</td><td class="txt">Fresh listing (5 DOM per listing, though a conflicting snippet implies ~204 DOM — unreconciled), "fixer/extensive repairs" marketing</td><td class="txt">A conditional renegotiate path exists near $25,000–$30,000 ONLY if a walkthrough confirms light cosmetic-only rehab (no electrical/plumbing/foundation work) — directly contradicted by the listing's own language, so treat as unlikely, not a live play</td></tr>
+          <tr><td class="txt">3111 Station St</td><td class="txt">$40,000–$55,000 (speculative, low-probability)</td><td class="txt">$0 under base case</td><td class="txt">n/a — base case has no positive walk-away</td><td class="txt">Estate sale, court-approval required, same block has a 10-property distressed/receivership portfolio nearby — a genuine must-transact-eventually seller class</td><td class="txt">Only viable via a stacked-optimistic scenario (upside ARV, zero rehab contingency, no probate delay) that a supervised-probate court is unlikely to bless at ~50-60% off ask. Worth a wholesale/assignment feeler, not a committed buy-and-hold offer</td></tr>
         </tbody>
       </table>
     </div>
-    <p style="font-size:13.5px;color:var(--ink-2)">No price on any of the 3 new underwrites clears the ≥20% ROI target this week. Per the operator's own rule, every KILL is reported here as an offer candidate at MAO, not silently dropped — most will be rejected, but offer volume at MAO is the edge.</p>
+    <p style="font-size:13.5px;color:var(--ink-2)">No price on any of the 3 new underwrites clears the ≥20% ROI target at a seller-plausible price this week. Per the operator's own rule, every KILL is reported here rather than silently dropped — but two of three (Denny, Station) have no base-case price that works at all, which is a materially different and worse situation than a normal "renegotiate lower" KILL.</p>
   </section>
 
   <section>
@@ -192,10 +192,10 @@
       <table>
         <thead><tr><th class="txt">Address</th><th class="txt">Trigger</th><th class="txt">Current status</th><th class="txt">Fired?</th></tr></thead>
         <tbody>
-          <tr><td class="txt">123 S Butler Ave 46219</td><td class="txt">Re-enters below $60,000</td><td class="txt">Active, $159,900 (cut from $164,900; originally $225,000 Feb 2025), ~431+ DOM, 4bd/2ba 1,736sqft — mycarmelrealty.com MBR22023730</td><td class="txt">No</td></tr>
-          <tr><td class="txt">1613 Draper St 46203</td><td class="txt">Re-enters below $50,000</td><td class="txt">Conflicting: $129,900 (Homes.com, "$40K price drop") vs $149,900 (mycarmelrealty MBR22077545, cut from $169,900 on 5/4/26) — neither source dated after May 2026, re-verify directly</td><td class="txt">No</td></tr>
-          <tr><td class="txt">1152 Churchman Ave 46203</td><td class="txt">Re-enters near land value</td><td class="txt">UNKNOWN — no listing, sale, or Marion County assessor/parcel record surfaced despite repeated targeted searches across two consecutive runs. Nearest comparable signal: 1226 Churchman Ave is a $55,000 vacant buildable lot (0.11ac) a few doors down. Needs a direct county-assessor pull next run.</td><td class="txt">Unknown</td></tr>
-          <tr><td class="txt">1138 Harlan St 46203</td><td class="txt">Block test for Churchman (context, not a trigger)</td><td class="txt">Underwritten this week — KILL, HIGH confidence, MAO $33,500 vs $211,000 ask. Even a full-gut flip on this block can't clear the numbers at retail asking price. Signal for Churchman: a flip exit here needs a very low entry price, not a renovated-resale play.</td><td class="txt">N/A (signal noted)</td></tr>
+          <tr><td class="txt">123 S Butler Ave 46219</td><td class="txt">Re-enters below $60,000</td><td class="txt">Conflicting records: $215,000 (evrealestate.com) vs. $159,900 (mycarmelrealty MBR22023730, 431+ DOM). Both far above $60,000 either way</td><td class="txt">No</td></tr>
+          <tr><td class="txt">1613 Draper St 46203</td><td class="txt">Re-enters below $50,000</td><td class="txt">Active $149,900, cut from $169,900 on 5/4/26, 68 DOM (mycarmelrealty MBR22077545) — well above $50,000</td><td class="txt">No</td></tr>
+          <tr><td class="txt">1152 Churchman Ave 46203</td><td class="txt">Re-enters near land value</td><td class="txt">RESOLVED this run (stuck 2 prior runs): active $199,900, cut from $209,900 on 5/4/26, originally $279,900 (9/4/25), 236 DOM, 4bd/2ba 3,212sqft (mycarmelrealty MBR22060766). Best-effort judgment: NOT near land value for a 3,200+sqft structure — but no Marion County assessor parcel/land-value record could be found to confirm directly</td><td class="txt">No (best-effort)</td></tr>
+          <tr><td class="txt">1138 Harlan St 46203</td><td class="txt">Block test for Churchman (context, not a trigger)</td><td class="txt">No active listing, sale, or owner record found this run. Only data point: a TopHap AVM (modeled, not observed) estimate of $111,888</td><td class="txt">Unknown</td></tr>
         </tbody>
       </table>
     </div>
@@ -215,13 +215,13 @@
   </section>
 
   <footer id="footer-text">
-    Model: all_in = purchase + rehab_used (likely, +20–25% contingency given little-to-zero interior evidence on all three properties this run) + 1.5% buy closing + holding (~$6K/yr scaled to hold_months) + hard-money financing (2 pts + 11% APR, 80% LTC on price+rehab). net_sale = 0.92 × base ARV; spread = net_sale − all_in; ROI = spread ÷ all_in; MAO = min(0.70×ARV_base − rehab_used, ARV_base − rehab_used − fixed costs − max($50,000, 0.12×ARV_base)).
+    Model: all_in = purchase + rehab_used (likely, +25–30% contingency given little-to-zero interior evidence on all three properties this run) + 1.5% buy closing + holding (~$6K/yr scaled to hold_months) + hard-money financing (2 pts + 11% APR, 80% LTC on price+rehab). net_sale = 0.92 × base ARV; spread = net_sale − all_in; ROI = spread ÷ all_in; MAO = min(0.70×ARV_base − rehab_used, ARV_base − rehab_used − fixed costs − max($50,000, 0.12×ARV_base)).
     <br><br>
-    <strong>Environment constraint this run:</strong> WebFetch and raw outbound curl were denied network-wide for every external host tested this session (google.com, fred.stlouisfed.org, redfin.com, zumper.com, craigslist, tolemi, govease.com, discord.com) — confirmed via the agent-proxy status endpoint as a session-level network policy restriction, not a site-specific block. GitHub git operations were unaffected and worked normally. As a result, every market-pulse, comp, rent, and off-market figure this run was gathered via WebSearch snippets only, each with a cited source URL — never a direct page fetch. The off-market/distress sweep (Craigslist FSBO, fsbo.com, the DMD "Vacant to Vibrant" Tolemi land-bank map, both GovEase sheriff-sale and tax-sale endpoints, Auction.com, Hubzu) again produced zero usable rows via WebSearch this run — a hard, recurring gap, not backfilled. FRED's three named metro series were not retrievable in current form; only fragmentary/stale cached figures surfaced via search.
+    <strong>Environment constraint this run:</strong> WebFetch and raw outbound fetches were denied (DNS-level) for every external host tried this session — redfin.com, zumper.com, fred.stlouisfed.org, mycarmelrealty.com, estately.com, craigslist.org, tolemi.com, liveauctions.govease.com — the third consecutive week of this restriction. WebSearch worked normally throughout and was the sole data source; every market, comp, rent, and off-market figure this run carries a cited URL and is tagged CONFIRMED (observed in a snippet tied to a specific source) or SNIPPET-ONLY / ASSUMPTION. The off-market/distress sweep again produced almost nothing usable: Craigslist and Hubzu return zero hits via WebSearch (not DNS-blocked — simply not indexed by the search tool at all), and this run additionally found no evidence that Marion County Sheriff Sales actually run on GovEase as the standing brief assumes — every GovEase+Marion-County search resolved to other states. This should be verified directly before the 11/20 sheriff sale rather than carried forward as fact.
     <br><br>
-    <strong>Why each dies, in one line:</strong> <em>1138 Harlan St</em> — asking price is ~6.3× the computed MAO even using a generous $330,000 base ARV; the deal fails on the combination of a large, unconfirmed full-gut rehab budget ($197,500 incl. 25% contingency) and 8 months of carry/financing on a 1965 structure with zero interior evidence beyond the listing's own "gutted" claim — every red-team variant (comp exclusion, GLA adjustment, abatement cost, longer hold, higher financing rate) stays solidly negative. <em>35 N Euclid Ave</em> — even taking the seller's own marketing claims at face value and skipping a 2nd-bathroom addition, the best-case scenario is only break-even (−1.8% ROI); the primary scenario, which prices in the real functional-obsolescence cost of adding a bath to a 6-bed/1-bath house, is −31.8%. Seller financing being offered on an "investor special" is read as a signal the seller already failed to sell at this price via normal channels. <em>4633 Shelbyville Rd</em> — the single most expensive assumption error available (taking the listing agent's own unverified "$245K median comp" claim at face value) still can't make this deal clear a 10% ROI floor; the zip's headline comp stats are contaminated by a much higher-value new-construction subdivision sharing the same zip code, and the subject's own 3-cut, stalling price history reads as a seller grinding toward retail rather than one who is acutely motivated to transact.
+    <strong>Why each dies, in one line:</strong> <em>1420 N Denny St</em> — the only verifiable, size-comparable comp (a 2.7x-larger same-street house) implies an ARV at or below the $59,900 ask once the one unsourced comp is stripped out; red-teaming confirmed that even a $0 purchase price only reaches +15.1% ROI under base-case rehab, meaning the deal is upside-down on rehab-to-ARV ratio, not on price. <em>5915 E Shimer Ave</em> — Base ARV ($104,000) is already below the $109,000 ask before a rehab dollar is spent, and the subject's exact statistical twin two doors down has sat unsold for 80 days, capping any upside story; the secondary rental exit that looked viable under a simplified cap-rate formula collapses to 4–5% once rehab cost is correctly included in the basis. <em>3111 Station St</em> — red-team verified the 70%-rule constraint alone is negative at a hypothetical $0 purchase price (independent of the task formula's $50,000 profit floor, which is separately confirmed to be miscalibrated for a property this cheap but doesn't change the verdict either way); the only workable price band ($40–55K) requires a supervised-probate court to approve roughly a 50–60% discount, which is specifically the kind of sale that oversight exists to prevent.
     <br><br>
-    <strong>Discord post:</strong> Attempted via curl to the webhook URL — denied by this session's network policy (discord.com not an allowed host), the same restriction that blocked WebFetch/FRED/Redfin above. This is a tool/environment-level block, not a webhook misconfiguration; flagged here and in the run report rather than silently skipped. Public dashboard mirror: <code>https://mixupmarketing7.github.io/deal-boards/dashboard.html</code>. Built by the MONEYBALL pipeline (scout → underwrite → red-team → report).
+    <strong>Discord post:</strong> sent via webhook this run. Public dashboard mirror: <code>https://mixupmarketing7.github.io/deal-boards/dashboard.html</code>. Built by the MONEYBALL pipeline (scout → underwrite → red-team → report).
   </footer>
 </div>
 
@@ -231,31 +231,31 @@
 /* FLEET_DATA — regenerated by each weekly cron run */
 const FLEET_DATA = [
   {
-    addr: "4633 Shelbyville Rd", zip: "46237",
-    ask: 189900, rehab: 68750, carry: 18519, selling: 16960,
-    arv: { down: 190000, base: 212000, up: 233000 },
-    offer: "$61,000–$71,883", mao: "$71,883", walk: "≈$94,000",
-    loss: 84978,
-    why: "Only one independently-sourced closed comp was found (2089 E Epler Ave, $195,000, 3/2026 — different zip, distance unconfirmed); the zip 46237 median ($275,000) is contaminated by a structurally different, much higher-value new-construction subdivision pocket (Galludet) sharing the same zip as this 1955 unplatted ranch, so it was excluded from Base ARV. The listing agent's own claim of a '$245,000, 5-comp median' is unverified, self-serving marketing with no addresses disclosed. Red-team's single most important finding: even taking that unverified agent claim at full face value, plus a light cosmetic rehab and a fast 4-month hold, the deal is still roughly break-even to negative (−9.6% ROI) — there is no honest combination of assumptions that clears the ≥20% target at the current ask. The 3-cut price history (−9.5% over ~6 weeks, then an apparent stall) reads as a grinding-toward-retail seller rather than an acutely motivated one. Listing status itself is unverified for 5+ months — reconfirm via live MLS before any outreach.",
-    findings: "Red-teamed MED-HIGH confidence — math is unambiguous, but current list status and tight closed comps are unresolved data gaps", gaps: 7
+    addr: "1420 N Denny St", zip: "46201",
+    ask: 59900, rehab: 59375, carry: 11055, selling: 6600,
+    arv: { down: 63750, base: 82500, up: 108750 },
+    offer: "none clears 20% ROI", mao: "$0*", walk: "≈$9,267",
+    loss: 54430,
+    why: "ARV rests on a 2-point blend where only one comp is both verified and size-matched — and that one (36 N Denny St, same street) is 2.7x the subject's size. Red-team found that stripping the single unverifiable comp (821 N Bradley Ave, no source URL) and using only the verified same-street sale drops ARV to $53,670 — BELOW the ask price itself. Rehab is 100% remote-estimated at $59,375 (25% contingency), equal to $79/sqft once contingency is included, 32-47% above the generic 'Heavy' tier benchmark, reflecting real small-house diseconomy plus 1941-vintage knob-and-tube/galvanized/foundation risk. Red-team's decisive finding: even at a hypothetical FREE ($0) purchase price, the best achievable ROI is +15.1% — still short of the 20% target under base-case rehab. A narrow path to 20% ROI exists only via a ~$28,200 price AND confirmed cosmetic-only rehab, which directly contradicts the listing's own 'fixer/extensive repairs' language. A conflict between '5 DOM' and an implied ~204 DOM on the same listing was never reconciled.",
+    findings: "Red-teamed HIGH confidence — comp-stripped ARV makes this worse than the stated base case, not better", gaps: 9
   },
   {
-    addr: "35 N Euclid Ave", zip: "46201",
-    ask: 100000, rehab: 131000, carry: 16860, selling: 14800,
-    arv: { down: 150000, base: 185000, up: 230000 },
-    offer: "$0–$70,000 (contingent on walkthrough)", mao: "$0–$72,000*", walk: "≈$65,000",
-    loss: 79160,
-    why: "A 6-bedroom/1-bath 1910 house carries a real functional-obsolescence problem: the listing's 'investor special, needs finishing work' framing plus seller financing offered at 10% down signals a prior failed sale at this price. Primary scenario prices in a 2nd-bathroom addition ($20-30K) given the 1-bath/6-bed mismatch, driving rehab to $131,000 (20% contingency) and ROI to −31.8%. An optimistic scenario that takes the seller's claims at face value and skips the bath addition only reaches break-even (−1.8% ROI) — still a kill, but close enough that a confirmed interior walkthrough could flip the verdict to a conditional renegotiate below ~$65,000-$70,000. Comp set required both radius and time-window widening in every direction (only 4 usable closed $/sqft comps found, ranging $45-$172/sqft — a sign of real block-to-block instability in this submarket, not a tight band). No 6-bedroom rent comparable exists anywhere in the zip, so a room-rental pivot is unverified and itself requires solving the bath problem first.",
-    findings: "Red-teamed MEDIUM confidence — directionally robust KILL at ask, with a genuine conditional renegotiate path pending a walkthrough", gaps: 8
+    addr: "5915 E Shimer Ave", zip: "46219",
+    ask: 109000, rehab: 66625, carry: 15173, selling: 8320,
+    arv: { down: 96000, base: 104000, up: 116000 },
+    offer: "$0–$12,000", mao: "≈$5,700 (20% ROI breakeven)", walk: "≈$12,400",
+    loss: 95118,
+    why: "Base ARV ($104,000) sits below the subject's own $109,000 ask before a single rehab dollar is spent — the underwriter's own flag. The property's exact statistical twin two doors down (5936 E Shimer, same vintage/size/layout) has sat unsold for 80 DOM, longer than the subject's own 46 DOM — a directly-observed, hard cap on upside. Red-team found the formula MAO is worse than originally stated (-$27,798 fully-loaded vs. the stated -$20,070) once the financing-interest leg is correctly included in the fixed-cost term. The secondary rental exit looked like it cleared an 8% cap-rate target under the task's simplified 90%-vacancy-only formula (10.6-13.3%), but red-team showed this collapses to 4-5% once rehab cost is correctly folded into the cap-rate basis — the 1949 knob-and-tube/galvanized-risk systems can't be rented or pass inspection without that spend, an exit-frame mismatch the original number missed. The one genuine finding: a price near $5,000-$12,000 (89-95% below ask) does mathematically clear 20% ROI — a real longshot lowball, not a negotiation.",
+    findings: "Red-teamed HIGH confidence — rental-exit cap rate overstated; flip-exit kill confirmed and deepened", gaps: 8
   },
   {
-    addr: "1138 Harlan St", zip: "46203",
-    ask: 211000, rehab: 197500, carry: 34501, selling: 26400,
-    arv: { down: 260000, base: 330000, up: 390000 },
-    offer: "$24,000–$33,500", mao: "$33,500", walk: "≈$47,000–$51,500",
-    loss: 142566,
-    why: "A full-gut 1965 Craftsman (demolition complete, fully gutted, no heat/cooling/appliances) with zero interior evidence beyond the listing's own marketing claim. Base ARV ($330,000) was deliberately held well below the naive 3-comp mean ($407,725) because the strongest 'renovated flip' comps sit inside Fountain Square's documented core, while the subject's own 'Fountain Square adjacent' claim is unverified marketing copy on a disputed neighborhood boundary — red-teaming this discount in the other direction (excluding the one outlier comp entirely) still implies an ARV near $359,000, confirming the $330,000 base is conservative, not inflated. A 25% contingency (not 10-15%) was used given genuinely unknown foundation/electrical/plumbing/roof condition on a 61-year-old full gut. Every red-team correction tested (comp exclusion, GLA/size-mismatch adjustment, missing lead/asbestos abatement line, longer 10-month hold, higher-risk 3pt/13% financing) kept ROI in the −32% to −39% range; the correlated downside scenario reaches −58.3%. A rental-pivot exit was also tested and fails a basic yield screen (~4.7-5.1% gross yield, well below a 1%-rule target).",
-    findings: "Red-teamed HIGH confidence — no single assumption is doing all the work; the deal fails on the combination", gaps: 10
+    addr: "3111 Station St", zip: "46218",
+    ask: 100000, rehab: 70850, carry: 23516, selling: 7600,
+    arv: { down: 78000, base: 95000, up: 118000 },
+    offer: "$40,000–$55,000 (speculative)", mao: "$0 under base case", walk: "n/a — no positive walk-away",
+    loss: 106966,
+    why: "The underwriter's own research found the task-given $100,000 ask may itself be stale — the only price data found was an 18-20 month-old $110,000 snapshot, with current status unverified (could be sold, withdrawn, or relisted). Direct, current evidence shows distressed/vacant inventory concentrated on this exact block right now: 2717 Station St, a few doors down, is in federal-court receivership, one of 10 vacant properties from the same seller/agent. Red-team independently verified the real kill shot: the 70%-rule term alone (0.70xARV_base minus rehab_used) is already negative (-$4,350) at a hypothetical $0 purchase price — no acquisition price, including free, clears a basic profit-margin test under base-case rehab. Red-team separately confirmed the underwriter's critique of the model's flat $50,000 profit floor (miscalibrated for a sub-$120K-ARV property, where 12% of ARV never exceeds it) is legitimate methodology, not an attempt to flatter a dead deal -- both the floor-inclusive and floor-free versions return KILL. Only a stacked-optimistic, contingency-waived scenario supports $40,000-$55,000, and a supervised Indiana probate court approving a ~50-60% discount off even the stale ask is exactly the outcome such court oversight exists to prevent.",
+    findings: "Red-teamed HIGH confidence — $50K profit-floor critique verified legitimate, not a rescue attempt; verdict unchanged either way", gaps: 10
   }
 ];
 /* /FLEET_DATA */
@@ -331,4 +331,6 @@ document.addEventListener("focusin", e => {
 });
 document.addEventListener("focusout", () => { tip.style.opacity = 0; });
 </script>
+
+</body></html>
 </body></html>
