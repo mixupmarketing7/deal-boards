@@ -1,0 +1,219 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow,noarchive,nosnippet"><meta name="viewport" content="width=device-width, initial-scale=1"><title>880 Cascade Ave SW — Rental Deal Board</title></head><body>
+<style>
+  :root{
+    --ink:#12161c; --ink-2:#3d4756; --ink-3:#6b7686;
+    --bg:#fbfaf8; --panel:#ffffff; --rule:#e3e0da; --rule-2:#f0eeea;
+    --red:#a3231f; --red-bg:#fbeceb;
+    --green:#186b4f; --green-bg:#eaf4ef;
+    --amber:#8a5a06; --amber-bg:#fbf2e0;
+    --accent:#1b3a5c; --accent-bg:#e8eef5;
+    --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Helvetica,Arial,sans-serif;
+    --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --ink:#e8e6e1; --ink-2:#b3b8c0; --ink-3:#858d99;
+      --bg:#12151a; --panel:#181c23; --rule:#2b313b; --rule-2:#222731;
+      --red:#f0736c; --red-bg:#2c1a1a;
+      --green:#5fc79b; --green-bg:#16261f;
+      --amber:#e0ac52; --amber-bg:#2a2113;
+      --accent:#8fb8e0; --accent-bg:#1a2533;
+    }
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);
+       font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:1000px;margin:0 auto;padding:0 22px 96px}
+  header{border-bottom:3px solid var(--ink);padding:44px 0 20px;margin-bottom:26px}
+  .eyebrow{font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-3);margin:0 0 14px}
+  h1{font-family:var(--serif);font-size:clamp(30px,5.2vw,46px);line-height:1.08;margin:0 0 6px;letter-spacing:-.015em;font-weight:600}
+  .sub{color:var(--ink-2);font-size:15px;margin:0}
+  .badge{display:inline-block;font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;padding:5px 11px;border-radius:3px;font-weight:600;background:var(--red-bg);color:var(--red);border:1px solid currentColor;margin-bottom:16px}
+  .internal{font-size:13px;color:var(--amber);background:var(--amber-bg);border:1px solid currentColor;border-radius:3px;padding:10px 14px;margin:0 0 22px;line-height:1.5}
+  .verdict{background:var(--panel);border:1px solid var(--rule);border-left:4px solid var(--red);padding:24px 26px;margin:0 0 12px;border-radius:3px}
+  .verdict p{margin:0 0 12px;font-size:19px;font-family:var(--serif);line-height:1.45}
+  .verdict p:last-child{margin-bottom:0}
+  .verdict .ex{font-family:var(--sans);font-size:15px;color:var(--ink-2);line-height:1.55}
+  .nums{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--rule);border:1px solid var(--rule);margin:22px 0 8px;border-radius:3px;overflow:hidden}
+  .num{background:var(--panel);padding:20px 18px}
+  .num .k{font-family:var(--mono);font-size:10px;letter-spacing:.13em;text-transform:uppercase;color:var(--ink-3);margin:0 0 8px}
+  .num .v{font-family:var(--mono);font-size:clamp(22px,3.4vw,30px);font-weight:600;letter-spacing:-.02em;margin:0;line-height:1}
+  .num .n{font-size:12.5px;color:var(--ink-3);margin:8px 0 0;line-height:1.4}
+  .v.bad{color:var(--red)} .v.ok{color:var(--green)} .v.mid{color:var(--amber)}
+  @media(max-width:660px){.nums{grid-template-columns:1fr}}
+  section{margin:52px 0 0}
+  h2{font-family:var(--serif);font-size:26px;margin:0 0 4px;letter-spacing:-.01em;font-weight:600;padding-bottom:9px;border-bottom:1px solid var(--ink)}
+  h2 .n{font-family:var(--mono);font-size:13px;color:var(--ink-3);font-weight:400;margin-right:10px;letter-spacing:.06em}
+  h3{font-size:13px;font-family:var(--mono);letter-spacing:.11em;text-transform:uppercase;color:var(--ink-3);margin:30px 0 10px;font-weight:600}
+  .lede{font-size:17px;color:var(--ink-2);margin:14px 0 0;font-family:var(--serif)}
+  p{margin:14px 0}
+  .scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:18px 0}
+  table{border-collapse:collapse;width:100%;font-size:14.5px;min-width:560px}
+  th{text-align:left;font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3);padding:0 12px 8px 0;font-weight:600;border-bottom:1px solid var(--ink);white-space:nowrap}
+  td{padding:10px 12px 10px 0;border-bottom:1px solid var(--rule-2);vertical-align:top}
+  tbody tr:last-child td{border-bottom:1px solid var(--rule)}
+  td.n,th.n{text-align:right;font-family:var(--mono);font-variant-numeric:tabular-nums;padding-right:0;padding-left:16px;white-space:nowrap}
+  td.n + td:not(.n), th.n + th:not(.n){padding-left:18px}
+  tr.tot td{border-top:2px solid var(--ink);border-bottom:none;font-weight:700;padding-top:12px}
+  .key{font-weight:600}
+  .bad{color:var(--red)} .good{color:var(--green)} .warn{color:var(--amber)}
+  .mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
+  .small{font-size:13px;color:var(--ink-3);overflow-wrap:anywhere}
+  .flag{display:inline-block;font-family:var(--mono);font-size:9.5px;letter-spacing:.09em;text-transform:uppercase;padding:2px 6px;border-radius:2px;font-weight:600;vertical-align:1px;white-space:nowrap}
+  .f-ok{background:var(--green-bg);color:var(--green)}
+  .f-as{background:var(--amber-bg);color:var(--amber)}
+  .f-no{background:var(--red-bg);color:var(--red)}
+  .sig{border-left:3px solid var(--rule);padding:2px 0 2px 20px;margin:24px 0}
+  .sig h4{margin:0 0 6px;font-size:16.5px;font-family:var(--serif);font-weight:600}
+  .sig p{margin:0;font-size:15px;color:var(--ink-2)}
+  .chart{margin:22px 0 8px}
+  .row{display:grid;grid-template-columns:210px 1fr 104px;align-items:center;gap:14px;padding:10px 0;border-bottom:1px solid var(--rule-2)}
+  .row:last-child{border-bottom:none}
+  .row .lbl{font-size:13.5px;color:var(--ink-2);line-height:1.3}
+  .row .lbl b{color:var(--ink);font-weight:600}
+  .track{position:relative;height:24px;background:var(--rule-2);border-radius:2px}
+  .bar{position:absolute;top:3px;bottom:3px;border-radius:2px}
+  .bar.cost{left:0;background:var(--red)}
+  .bar.val{left:0;background:var(--accent)}
+  .bar.loss{right:0;background:var(--red)}
+  .row .amt{font-family:var(--mono);font-size:14.5px;text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
+  .legend{display:flex;gap:18px;flex-wrap:wrap;font-size:12.5px;color:var(--ink-3);margin:6px 0 0}
+  .legend i{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+  .cap{font-size:12.5px;color:var(--ink-3);margin:10px 0 0;font-family:var(--mono)}
+  @media(max-width:600px){.row{grid-template-columns:1fr 92px;gap:6px 10px}.row .lbl{grid-column:1 / -1}.row .amt{font-size:13px}}
+  .call{background:var(--panel);border:1px solid var(--rule);border-radius:3px;padding:20px 22px;margin:24px 0}
+  .call.kill{border-left:4px solid var(--red)}
+  .call.note{border-left:4px solid var(--accent)}
+  .call.good{border-left:4px solid var(--green)}
+  .call p:first-child{margin-top:0} .call p:last-child{margin-bottom:0}
+  ol.rank{padding-left:0;list-style:none;counter-reset:r;margin:18px 0}
+  ol.rank li{counter-increment:r;position:relative;padding:12px 0 12px 44px;border-bottom:1px solid var(--rule-2)}
+  ol.rank li::before{content:counter(r);position:absolute;left:0;top:12px;width:26px;height:26px;background:var(--ink);color:var(--bg);border-radius:50%;font-family:var(--mono);font-size:12px;display:flex;align-items:center;justify-content:center;font-weight:700}
+  ol.rank li b{display:block;font-size:15px;margin-bottom:3px}
+  ol.rank li span{font-size:14px;color:var(--ink-2)}
+  footer{margin-top:64px;padding-top:22px;border-top:1px solid var(--rule);font-size:12.5px;color:var(--ink-3);line-height:1.75}
+  footer a{color:var(--ink-3)}
+  .srcs{word-break:break-word}
+</style>
+
+<div class="wrap">
+<header>
+  <p class="eyebrow">Deal board · Buy-and-hold rental · Atlanta 30311 · 12 Nov 2026</p>
+  <span class="badge">Pass at ask · Renegotiate or walk</span>
+  <h1>880 Cascade Ave SW</h1>
+  <p class="sub">1948 brick ranch · 1,204 sq ft · marketed 3 bed / 2 bath (county record: 2 bed) · listed $210,000 · underwritten as a long-term rental for Jabari Jones</p>
+</header>
+
+<p class="internal"><b>Internal.</b> This page shows the maximum offer and the walk-away price. Share it with Alvin's client only. Never send it, or these numbers, to the listing agent or the seller.</p>
+
+<div class="verdict">
+  <p>As a rental at $210,000, this house loses about <b>$550 a month</b> and needs about <b>$82,679 in cash</b>. The rent carries a price of about <b>$122,000–$136,000</b>.</p>
+  <p class="ex">Worked example, base case: $1,900 rent × 12 = $22,800. Take off $1,596 for empty months and $13,182 for taxes, insurance, a termite bond, management, repairs, a repair reserve and leasing. That leaves $8,022 a year ($668 a month) before the mortgage. A $168,000 loan at 7.875% costs $14,617 a year. The house comes up $6,595 a year short.</p>
+  <p class="ex">It is priced for a home buyer, not an investor. Similar renovated houses sell near $200,000, but the rent only carries about $122,000–$136,000. In a ZIP where values fell 6.5% last year, there is no near-term appreciation to make up the gap.</p>
+</div>
+
+<div class="nums">
+  <div class="num"><p class="k">Offer zone</p><p class="v mid">$120K–$128K</p><p class="n">Cash flow about even in the base case ($122,000 break-even). Ask the seller to finish the required make-ready.</p></div>
+  <div class="num"><p class="k">Maximum offer (MAO)</p><p class="v ok">$135,000</p><p class="n">Only if the seller finishes the required make-ready before closing and the inspection is clean. Without that, $130,000, and he needs about $60,000 cash.</p></div>
+  <div class="num"><p class="k">Walk away above</p><p class="v bad">$136,000</p><p class="n">Above this he loses money every year, even counting loan paydown.</p></div>
+</div>
+<p class="small">Cash is the binding limit. If he does the make-ready himself, even $120,000 needs about $56,700 (20% down, closing, make-ready, lease-up and lender reserves). Jabari has $30,000–$50,000. At $135,000 with the seller doing the required work, he needs about $39,336 plus $7,165 in reserves, and cash flow is about −$73/mo before loan paydown.</p>
+
+<section>
+  <h2><span class="n">01</span>Evidence inventory</h2>
+  <h3>Confirmed</h3>
+  <div class="scroll"><table><thead><tr><th>Item</th><th>Finding</th><th>Source</th></tr></thead><tbody><tr><td><span class="flag f-ok">Confirmed</span> Price and history</td><td>$210,000. Listed 12/23/2024 at $280,000, cut to $210,000. Relisted twice. About 452 days marketed. Two contracts near $210,000 failed (fall 2025, Sept 2026). No contract at $239,900–$280,000.</td><td>Georgia MLS 10831704; FMLS 7822480; Redfin history</td></tr><tr><td><span class="flag f-ok">Confirmed</span> House</td><td>1,204 sq ft, 1948, crawl space, painted brick + vinyl rear section, refinished oak floors, new kitchen cabinets, two finished baths.</td><td>Listing photos (30 reviewed); county record</td></tr><tr><td><span class="flag f-ok">Confirmed</span> Bedrooms on record</td><td><b>2</b> bed / 2 bath on the public record. The listing says 3.</td><td>Rentometer public-record panel</td></tr><tr><td><span class="flag f-ok">Confirmed</span> Owner and taxes</td><td>Chapel of Christian Love since a $40,000 purchase on 12/29/2009. 2025 tax $2,934 on assessed $71,720.</td><td>Fulton GIS; Rentometer deed panel</td></tr><tr><td><span class="flag f-ok">Confirmed</span> Permits</td><td>Nothing in City of Atlanta Accela after 2017. The kitchen, bath and electrical work has no permit on file. A 2000 Roto-Rooter permit is on file.</td><td>Accela global search (no sign-in)</td></tr><tr><td><span class="flag f-ok">Confirmed</span> Flood</td><td>FEMA Zone X, minimal flood hazard (panel 13121C0352F).</td><td>FEMA National Flood Hazard Layer</td></tr><tr><td><span class="flag f-ok">Confirmed</span> Road</td><td>Cascade Ave is an urban minor arterial: about 15,600 cars a day at the nearest count station. A church sits directly across the street.</td><td>GDOT counts (2023); OpenStreetMap</td></tr></tbody></table></div>
+  <h3>Assumption</h3>
+  <div class="scroll"><table><thead><tr><th>Input</th><th>Value used</th><th>Why</th></tr></thead><tbody><tr><td><span class="flag f-as">Assumption</span> Rent</td><td>$1,900 base ($1,750 downside, $2,100 upside)</td><td>All evidence is asking rents. Houses of 1,000–1,300 sq ft nearby last asked a median $1,897.50, and asks are being cut. Busy road.</td></tr><tr><td><span class="flag f-as">Assumption</span> Rate</td><td>7.875%, 30-year, 20% down</td><td>Freddie Mac PMMS 7.18% (11/5/2026) plus about 0.7 for an investment property. No lender quote. Jabari may use any lender; get the rate with its APR.</td></tr><tr><td><span class="flag f-as">Assumption</span> Taxes</td><td>At least $2,934 a year</td><td>The 2025 bill. A sale below the county value of $179,300 lowers it only after an appeal; above that, 40% × price × 4.09%.</td></tr><tr><td><span class="flag f-as">Assumption</span> Insurance</td><td>$2,000 a year + $360 termite bond</td><td>Landlord (DP-3) policy on a 1948 house. No quote yet; some carriers decline old panel brands or old roofs.</td></tr><tr><td><span class="flag f-as">Assumption</span> Closing</td><td>3.5% of price</td><td>Lender fees, title, Georgia intangible tax, prepaid insurance and tax escrow.</td></tr><tr><td><span class="flag f-as">Assumption</span> Make-ready</td><td>$18,500</td><td>Required + cleanup items from the photos, plus 25%. No inspection.</td></tr><tr><td><span class="flag f-as">Assumption</span> Repair reserve</td><td>$300/month</td><td>1948 house with unpermitted work; estimator range $285–$400.</td></tr></tbody></table></div>
+  <h3>Missing: get these before any money moves</h3>
+  <div class="scroll"><table><thead><tr><th>Item</th><th>Why it matters</th></tr></thead><tbody><tr><td><span class="flag f-no">Missing</span> Why both contracts failed</td><td>If the cause was an inspection finding or a low appraisal, it changes every number below. The listing agent can say.</td></tr><tr><td><span class="flag f-no">Missing</span> Prior buyers’ inspection reports</td><td>The single most valuable document. Free if the seller shares them.</td></tr><tr><td><span class="flag f-no">Missing</span> Is the 3rd bedroom legal?</td><td>Egress window, closet, permit. A 2-bed house rents and appraises for less.</td></tr><tr><td><span class="flag f-no">Missing</span> Systems ages</td><td>Roof, furnace, AC, water heater, panel brand, sewer line. None were photographed.</td></tr><tr><td><span class="flag f-no">Missing</span> Closed leases</td><td>FMLS lease data would confirm the $2,000 rent. FMLS was signed out on 11/12.</td></tr></tbody></table></div>
+</section>
+
+<section>
+  <h2><span class="n">02</span>Market read</h2>
+  <p class="lede">Values are slipping, supply is heavy near the house, and rents are flat to soft.</p>
+  <div class="scroll"><table><thead><tr><th>Signal</th><th>Reading</th><th>Source</th></tr></thead><tbody><tr><td>Home values, ZIP 30311</td><td>Zillow index $233,756 (Jul 2026), <b class="bad">−6.5%</b> in a year, −16% in three years</td><td>ASRE warehouse (Zillow ZHVI)</td></tr><tr><td>Sale price per sq ft</td><td>Median $142/sf, <b class="bad">−9.8%</b> in a year. The median sale price rose 11.2%, but only because bigger houses sold.</td><td>Redfin ZIP page, 3 months to Oct 2026</td></tr><tr><td>Listings</td><td>182 active (+6.4% in a year); 30–40% have cut their price; 73–80 days to sell</td><td>Realtor.com Oct 2026; Redfin</td></tr><tr><td>Supply near the house</td><td>35 houses for sale within 0.5 mile vs 48 sold in a year: about <b>8.8 months</b> of supply</td><td>Redfin export (estimate)</td></tr><tr><td>Rents</td><td>Zillow rent index +4.9% for the ZIP (all types), but nearby house asks are being cut (one went $2,350 → $2,100 over 6 relists)</td><td>Zillow ZORI; RentCast history</td></tr><tr><td>Rental vacancy</td><td>8.5% in 30311 (Census 5-year)</td><td>ACS 2020–2024</td></tr></tbody></table></div>
+</section>
+
+<section>
+  <h2><span class="n">03</span>Value: closed sales, then attacked</h2>
+  <p class="lede">Within half a mile, prices split in two. Full renovations on quiet streets sold for $340,000–$400,000. Updated houses the size of this one sold for $150,000–$250,000, all slowly. Confidence is <b>low</b>: only two sales truly match.</p>
+  <div class="scroll"><table><thead><tr><th>Address</th><th>Sold</th><th class="n">Price</th><th class="n">Sq ft</th><th class="n">$/sf</th><th class="n">Days</th><th>Read</th></tr></thead><tbody><tr><td>1124 Graymont Dr SW (0.48 mi)</td><td>Aug 2026</td><td class="n">$205,000</td><td class="n">1,200</td><td class="n">$171</td><td class="n">184</td><td><b>Closest match.</b> Updated 3/2, quiet street. Listed $224,900.</td></tr><tr><td>876 Pinehurst Ter SW (0.43 mi)</td><td>Oct 2026</td><td class="n">$250,000</td><td class="n">1,115</td><td class="n">$224</td><td class="n">179</td><td>Full flip, better finish. On and off the market about 16 months, from $340,000.</td></tr><tr><td>1124 Westmont Rd SW (0.47 mi)</td><td>Oct 2026</td><td class="n">$195,000</td><td class="n">1,294</td><td class="n">$151</td><td class="n">96</td><td>3/1, updated. Listed $245,000.</td></tr><tr><td>1383 Almont Dr SW (0.48 mi)</td><td>Oct 2026</td><td class="n">$150,000</td><td class="n">1,203</td><td class="n">$125</td><td class="n">83</td><td>Same size and year, older update. Was a $1,750 rental.</td></tr><tr><td>1003 Cascade Rd SW (0.34 mi)</td><td>Feb 2026</td><td class="n">$285,000</td><td class="n">1,705</td><td class="n">$167</td><td class="n">16</td><td>On Cascade. Cosmetic update. Larger, with a basement.</td></tr><tr><td>1127 Cascade Rd SW (0.70 mi)</td><td>Aug 2026</td><td class="n">$256,500</td><td class="n">1,952</td><td class="n">$131</td><td class="n">92</td><td>On Cascade. First contract failed.</td></tr><tr><td>908 Cascade Ave SW (0.08 mi)</td><td>Jul 2026</td><td class="n">$455,000</td><td class="n">1,980</td><td class="n">$230</td><td class="n">39</td><td>Next block. Gutted to the studs. Superior: shows the block is not capped.</td></tr></tbody></table></div>
+  <div class="scroll"><table><thead><tr><th>Tier</th><th>Value</th><th>How</th></tr></thead><tbody><tr><td>Downside</td><td>$175,000</td><td>The $150K–$195K updated-house level and Cascade-frontage $/sf. Applies if the failed contracts were appraisal or inspection driven.</td></tr><tr><td><b>Base</b></td><td><b>$200,000</b></td><td>Mean of the two matching sales ($227,500) less 10% for the busy road. Below the $210,000 ask.</td></tr><tr><td>Upside</td><td>$225,000</td><td>Only if inspection shows renovated-grade work. Still below the $239,900 nobody took.</td></tr></tbody></table></div>
+  <p class="small">Land alone: about $90,000 (cleared lots nearby sold $85,000–$110,000). Older, un-renovated 3-beds nearby sold $127,000–$163,000 in 2026. The Redfin estimate of $204,739 is shown for context only, not as evidence.</p>
+</section>
+
+<section>
+  <h2><span class="n">04</span>Rent: what the house can earn</h2>
+  <div class="scroll"><table><thead><tr><th>Source</th><th>Reading</th><th>Kind</th></tr></thead><tbody><tr><td>Rentometer Pro: 72 three-bed houses within 1 mile, past 12 months</td><td>Median $2,225 · middle half $1,935–$2,574</td><td>Asking</td></tr><tr><td>RentCast: 3-bed houses of 1,000–1,300 sq ft that came off the market, Mar–Nov 2026 (n=18)</td><td>Median last ask $1,897.50</td><td>Asking (leased or withdrawn)</td></tr><tr><td>RentCast: 3-bed houses of 1,000–1,450 sq ft, same period (n=14)</td><td>Median $2,000 · median 36 days listed</td><td>Asking (leased or withdrawn)</td></tr><tr><td>RentCast estimate for the house</td><td>$2,050 (range $1,850–$2,250). It does not know about the road.</td><td>Estimate</td></tr><tr><td>999 Cascade Rd SW, a 3/2 on Cascade frontage</td><td>$1,350 ask, off after 8 days (condition unknown)</td><td>Asking</td></tr><tr><td>1224 Westmont Rd SW, closest profile (bungalow, hardwoods, deck)</td><td>$1,900 ask, active</td><td>Asking</td></tr><tr><td>Housing voucher (Atlanta Housing, area SW15)</td><td>3-bed payment standard $1,750; after the utility allowance, about <b>$1,310–$1,750</b> to the owner</td><td>Schedule</td></tr></tbody></table></div>
+  <p>Base rent <b>$1,900</b> (range $1,750–$2,100), 0–2% yearly growth, 30–60 days to lease after 3–5 weeks of make-ready. <b>The voucher lane earns less than the street here</b>, and if an inspector counts the house as a 2-bed, the voucher standard drops to $1,300.</p>
+</section>
+
+<section>
+  <h2><span class="n">05</span>Make-ready and the big unknowns</h2>
+  <p class="lede">The inside is mostly done. What a tenant needs on day one is not, and none of the major systems were photographed.</p>
+  <div class="scroll"><table><thead><tr><th>Before a tenant moves in</th><th class="n">Likely</th></tr></thead><tbody><tr><td>Stove (only an open gas stub now) and refrigerator</td><td class="n">$2,300</td></tr><tr><td>Bedroom window bars: make them open from inside, or remove</td><td class="n">$1,200</td></tr><tr><td>Smoke and carbon monoxide alarms (four gas appliances)</td><td class="n">$550</td></tr><tr><td>Electrical punch list and GFCI outlets (open box by the kitchen window)</td><td class="n">$1,560</td></tr><tr><td>Rigid dryer vent (now a foil hose into an old pipe)</td><td class="n">$450</td></tr><tr><td>Heat and AC service, plumbing punch list, water heater fixes, fireplace sealed, rekey</td><td class="n">$3,450</td></tr><tr><td>Lead-safe paint fixes on the old front windows and porch (pre-1978)</td><td class="n">$800</td></tr><tr><td>Unpermitted-work correction allowance</td><td class="n">$1,500</td></tr><tr><td>Cleanup, touch-up, yard and haul-off</td><td class="n">$2,700</td></tr><tr class="tot"><td><b>Total with a 25% cushion</b></td><td class="n"><b>$18,500</b></td></tr></tbody></table></div>
+  <div class="scroll"><table><thead><tr><th>Unknown</th><th class="n">If good</th><th class="n">If bad</th><th>How to check</th><th class="n">Cost</th></tr></thead><tbody><tr><td>Sewer line (1948 clay; trees; may tie in under Cascade Ave)</td><td class="n">$0</td><td class="n">$25,000</td><td>Sewer camera</td><td class="n">$250</td></tr><tr><td>Electrical panel brand and old wiring</td><td class="n">$0</td><td class="n">$16,500</td><td>Electrician or inspector with the panel cover off</td><td class="n">$200</td></tr><tr><td>Heat and AC: age, or whether the AC unit exists (none in photos)</td><td class="n">$150</td><td class="n">$12,000</td><td>HVAC tech; data-plate photo</td><td class="n">$150</td></tr><tr><td>Roof age (debris at the porch joint)</td><td class="n">$240</td><td class="n">$12,500</td><td>Roofer</td><td class="n">$200</td></tr><tr><td>Crawl space: rot, moisture, termites</td><td class="n">$0</td><td class="n">$19,000</td><td>Inspection with full crawl entry</td><td class="n">$500</td></tr><tr><td>Unpermitted kitchen, bath and wiring</td><td class="n">$0</td><td class="n">$13,500</td><td>Permit records + plumber/electrician</td><td class="n">$400</td></tr></tbody></table></div>
+  <p class="small">A realistic bad case (sewer, heat/AC and roof all replaced, everything else at likely) is about $59,100 before any cushion. That is the downside scenario below.</p>
+</section>
+
+<section>
+  <h2><span class="n">06</span>Pro forma at the $210,000 ask (base case)</h2>
+  <div class="scroll"><table><thead><tr><th>Line</th><th class="n">Year 1</th></tr></thead><tbody><tr><td>Rent, 12 × $1,900</td><td class="n">$22,800</td></tr><tr><td>Empty months (7%)</td><td class="n">−$1,596</td></tr><tr><td>Collected rent</td><td class="n">$21,204</td></tr><tr><td>Property taxes</td><td class="n">−$3,436</td></tr><tr><td>Landlord insurance</td><td class="n">−$2,000</td></tr><tr><td>Termite bond</td><td class="n">−$360</td></tr><tr><td>Management (8% of collected)</td><td class="n">−$1,696</td></tr><tr><td>Routine repairs (5%)</td><td class="n">−$1,140</td></tr><tr><td>Repair reserve ($300/mo)</td><td class="n">−$3,600</td></tr><tr><td>Leasing (half a month a year)</td><td class="n">−$950</td></tr><tr><td><b>Net before the mortgage</b></td><td class="n"><b>$8,022</b></td></tr><tr><td>Mortgage, $168,000 at 7.875%</td><td class="n">−$14,617</td></tr><tr class="tot"><td><b>Cash flow</b></td><td class="n"><b class='bad'>−$6,595 (−$550/mo)</b></td></tr></tbody></table></div>
+  <p class="small">Expenses run 64.8% of rent. Taxes and insurance alone are about 22%, so the investor rule of thumb of 50% does not fit this house. After a purchase below the county value, a tax appeal could bring the bill near 40% × price × 4.09% (about $2,200 at $135,000, about $60 a month better); that is not in the numbers. Year-one loan paydown is $1,439. Cash to close: $42,000 down + $7,350 closing + $18,500 make-ready + $4,803 carry and utilities while it is readied and leased = <b>$72,653</b>, plus about $10,026 the lender wants in reserve. If the appraisal comes in at the $200,000 base value, the loan shrinks and he needs about $8,000 more.</p>
+</section>
+
+<section>
+  <h2><span class="n">07</span>Scenarios: bad news travels together</h2>
+  <div class="scroll"><table><thead><tr><th></th><th class="n">Downside</th><th class="n">Base</th><th class="n">Upside</th></tr></thead><tbody><tr><td>Rent</td><td class="n">$1,750</td><td class="n">$1,900</td><td class="n">$2,100</td></tr><tr><td>Empty months</td><td class="n">10%</td><td class="n">7%</td><td class="n">6%</td></tr><tr><td>Rate</td><td class="n">8.250%</td><td class="n">7.875%</td><td class="n">7.500%</td></tr><tr><td>Make-ready</td><td class="n">$59,100</td><td class="n">$18,500</td><td class="n">$7,400</td></tr><tr><td>Net before mortgage</td><td class="n">$5,867</td><td class="n">$8,022</td><td class="n">$10,467</td></tr><tr><td>Cash flow per month at $210,000</td><td class="n">−$773</td><td class="n">−$550</td><td class="n">−$302</td></tr><tr><td>Debt coverage</td><td class="n">0.39</td><td class="n">0.55</td><td class="n">0.74</td></tr><tr><td>Cash needed incl. reserves</td><td class="n">$125,777</td><td class="n">$82,679</td><td class="n">$69,207</td></tr><tr><td>Price where cash flow breaks even</td><td class="n">$88,000</td><td class="n">$122,000</td><td class="n">$163,000</td></tr></tbody></table></div>
+  <p>Every case loses money at the ask. In the downside, the house also starts worth about $35,000 less than he paid.</p>
+</section>
+
+<section>
+  <h2><span class="n">08</span>Price ladder</h2>
+  <div class="scroll"><table><thead><tr><th class="n">Price</th><th class="n">Downside $/mo</th><th class="n">Base $/mo</th><th class="n">Upside $/mo</th><th class="n">Base incl. loan paydown</th><th class="n">Base coverage</th><th class="n">Base cash needed</th></tr></thead><tbody><tr><td class="n">$120,000</td><td class="n">−$190</td><td class="n">$14</td><td class="n">$243</td><td class="n">$83</td><td class="n">1.02</td><td class="n">$56,736</td></tr><tr><td class="n">$125,000</td><td class="n">−$221</td><td class="n">−$15</td><td class="n">$215</td><td class="n">$57</td><td class="n">0.98</td><td class="n">$58,158</td></tr><tr><td class="n">$130,000</td><td class="n">−$251</td><td class="n">−$44</td><td class="n">$187</td><td class="n">$30</td><td class="n">0.94</td><td class="n">$59,579</td></tr><tr><td class="n">$135,000</td><td class="n">−$281</td><td class="n">−$73</td><td class="n">$159</td><td class="n">$4</td><td class="n">0.91</td><td class="n">$61,001</td></tr><tr><td class="n">$140,000</td><td class="n">−$311</td><td class="n">−$102</td><td class="n">$131</td><td class="n">−$22</td><td class="n">0.87</td><td class="n">$62,422</td></tr><tr><td class="n">$150,000</td><td class="n">−$371</td><td class="n">−$160</td><td class="n">$75</td><td class="n">−$74</td><td class="n">0.82</td><td class="n">$65,265</td></tr><tr><td class="n">$165,000</td><td class="n">−$461</td><td class="n">−$247</td><td class="n">−$9</td><td class="n">−$153</td><td class="n">0.74</td><td class="n">$69,531</td></tr><tr><td class="n">$210,000</td><td class="n">−$773</td><td class="n">−$550</td><td class="n">−$302</td><td class="n">−$430</td><td class="n">0.55</td><td class="n">$82,679</td></tr></tbody></table></div>
+  <p class="small">Cash needed assumes he pays for the make-ready. Base-case tests: cash-flow break-even $122,000; break-even counting loan paydown $136,000; 6.5% yield on cost $109,000; 1.20 debt coverage $102,000.</p>
+</section>
+
+<section>
+  <h2><span class="n">09</span>Every exit, compared</h2>
+  <div class="scroll"><table><thead><tr><th>Path</th><th>Result at $210,000</th><th>Verdict</th></tr></thead><tbody><tr><td>Rental, 20% down (this board)</td><td>−$550/mo; $82,679 cash</td><td><span class="bad">Fails</span></td></tr><tr><td>Rental, 15% down</td><td>−$641/mo; less cash, bigger loss (plus mortgage insurance)</td><td><span class="bad">Fails</span></td></tr><tr><td>Voucher tenant</td><td>About $1,310–$1,750 to the owner, below the $1,900 street rent</td><td><span class="bad">Worse</span></td></tr><tr><td>Hold for appreciation</td><td>ZIP values −6.5% last year; 8.8 months of supply nearby</td><td><span class="bad">No support</span></td></tr><tr><td>Resell or flip</td><td>Base value $200,000 is below the price before any costs</td><td><span class="bad">Loss</span></td></tr><tr><td>Rental at $135K, seller finishes the required make-ready</td><td>−$73/mo before loan paydown; about $46,501 cash incl. reserves</td><td><span class="warn">The only version that fits his cash</span></td></tr></tbody></table></div>
+</section>
+
+<section>
+  <h2><span class="n">10</span>The seller</h2>
+  <p>A church that paid $40,000 in 2009 and has carried the house through two failed deals and about 452 days on the market. It cut the price 25% and took two contracts near $210,000. Its cost basis is low, so it can sell for less. But it has seen $210,000 offers twice, so expect it to anchor there.</p>
+  <p>The gap between the ask and the maximum offer is about <b>$75,000</b> (36%). The seller has cut 25% so far. A meeting point exists only if the reason the contracts failed is a real defect (sewer, structure, appraisal). That finding is the negotiation document. Open by asking why the deals fell through and for the prior inspection reports. Give the listing side the evidence and the price, never the maximum or the walk-away.</p>
+</section>
+
+<section>
+  <h2><span class="n">11</span>Red-team findings</h2>
+  <p class="lede">An adversarial pass tried to break this underwrite in both directions. Verdict: <b>RENEGOTIATE</b>. The first pass was right not to buy near the ask, but its maximum offer ($151K) and walk-away ($165K) were too high. Every correction below is now in the numbers on this page.</p>
+  <div class="scroll"><table><thead><tr><th>Severity</th><th>Claim attacked</th><th>Correction</th></tr></thead><tbody><tr><td><span class="flag f-as">Major</span></td><td>Offer zone $140K-$150K fits a buyer with $30K-$50K</td><td>At $151K he needs about $65,500 incl. reserves. The only structure that fits is about $135K with the seller finishing the required make-ready before closing: about $39,300 + $7,200 reserves.</td></tr><tr><td><span class="flag f-as">Major</span></td><td>Base rent $2,000</td><td>Houses of 1,000-1,300 sf (n=18) last asked a median $1,897.50, and asks are being cut. Base rent now $1,900.</td></tr><tr><td><span class="flag f-as">Major</span></td><td>Third bedroom treated as a free check</td><td>County record says 2 bed. If bedroom 3 is not legal, rent falls to about $1,700 and break-even to about $96K. Now a kill condition.</td></tr><tr><td><span class="flag f-as">Major</span></td><td>Deferred repairs ($25K expected) covered by a $300/mo reserve</td><td>A reserve cannot pay a day-one $25K. The maximum offer now holds only after inspection, with a dollar-for-dollar price cut for each sewer, heat/AC, roof, panel or crawl finding.</td></tr><tr><td><span class="flag f-as">Major</span></td><td>Taxes scale down with price; insurance $1,500; no termite line</td><td>Year-one tax stays at least $2,934 until an appeal. Insurance now $2,000; termite bond $360/yr added.</td></tr><tr><td><span class="flag f-as">Major</span></td><td>Downside used rent $1,850 and a 2.5-month lease-up</td><td>Downside now rent $1,750, 10% vacancy, 8.25%, $59,100 make-ready, 3.5-month lease-up: -$773/mo at the ask.</td></tr><tr><td><span class="flag f-as">Major</span></td><td>Walk-away $165K backed by a 50% expense ratio</td><td>Honest line items run 62-65% (taxes and insurance alone are about 20% of rent). Walk-away now $136K, where cash flow plus loan paydown breaks even.</td></tr><tr><td><span class="flag f-ok">Minor</span></td><td>Closing 2.5%; 1.5 months to lease</td><td>Closing 3.5% with prepaids and escrow; 2.5 months of carry plus $250/mo utilities while vacant.</td></tr><tr><td><span class="flag f-ok">Minor</span></td><td>Cash to close assumes the appraisal equals the price</td><td>At $210K, a $200K appraisal adds about $7,900 of cash; $175K adds about $27,700. Not an issue at $135K unless the appraiser drops bedroom 3.</td></tr><tr><td><span class="flag f-ok">Minor</span></td><td>Base value $200K</td><td>Kept. Nearby renovated sales point higher (about $288K after the road discount), but the house&#x27;s own record (no contract above $210K in 23 months) caps it. The gap is buyers pricing this house&#x27;s problems.</td></tr><tr><td><span class="flag f-ok">Minor</span></td><td>A $140K-$150K offer is attainable</td><td>$135K is 36% under an ask the seller has twice gone under contract at. Treat it as a low-probability bid; do the free checks first.</td></tr></tbody></table></div>
+</section>
+<section>
+  <h2><span class="n">12</span>Check first, cheapest first</h2>
+  <ol class="rank">
+    <li><b>Ask the listing agent why both contracts failed, and for the prior inspection reports, the disclosure and any permits.</b><span>Cost $0. Velma Moore, Bryan Realtors, 678-640-0966. Resolves the appraisal question and up to about $59,000 of repair risk.</span></li>
+    <li><b>Pull permit records and confirm the third bedroom.</b><span>Cost $0. A legal 3rd bedroom needs an egress window and a closet. It drives rent, appraisal and voucher size.</span></li>
+    <li><b>Landlord insurance quote and a lender quote with APR.</b><span>Cost $0. Jabari may use any lender.</span></li>
+    <li><b>Inspection with crawl entry, sewer camera, termite letter.</b><span>About $850, inside the due-diligence period. Answers sewer, panel, heat/AC, roof and crawl.</span></li>
+    <li><b>FMLS closed leases within half a mile.</b><span>Cost $0 once FMLS is signed in. Confirms or cuts the $2,000 rent.</span></li>
+  </ol>
+</section>
+
+<section>
+  <h2><span class="n">13</span>Reopen only if all three hold</h2>
+  <ol class="rank">
+    <li><b>The seller accepts $135,000 or less and finishes the required make-ready before closing.</b><span>Stove, refrigerator, window-bar releases, smoke and CO alarms, dryer vent, electrical punch list. Expect a no at first; a failed-contract finding is the lever.</span></li>
+    <li><b>The inspection, sewer camera and termite letter come back clean,</b><span>or the price drops dollar for dollar for each finding.</span></li>
+    <li><b>Bedroom 3 is a legal bedroom</b><span>(egress window, closet, insurable). If not, rent falls to about $1,700 and the house only works near $96,000.</span></li>
+  </ol>
+</section>
+
+<footer>
+  <p class="small"><b>Prepared</b> 12 Nov 2026 for Alvin Slate RE internal use. Built from closed-sale comps, rent research, a photo-based repair scope and a scripted pro forma (underwrite_880_cascade.py). Asking rents are not leases. Rates are assumptions, not quotes. Not an appraisal.</p>
+</footer>
+</div>
+</body></html>
