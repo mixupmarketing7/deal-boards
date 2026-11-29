@@ -1,4 +1,4 @@
-<!doctype html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Fleet Dashboard</title></head><body>
+<!doctype html><html><head><meta charset=utf8><meta name="robots" content="noindex,nofollow"><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <title>Fleet Underwrite — Indianapolis</title>
 <style>
   :root {
@@ -108,8 +108,7 @@
   .legend .key { display: inline-flex; align-items: center; gap: 6px; }
   .sw { width: 11px; height: 11px; border-radius: 3px; display: inline-block; }
 
-  .offers { background: var(--surface); border: 1px solid var(--ring); border-radius: 10px; padding: 4px 0; overflow-x: auto; }
-  .offers table { min-width: 760px; }
+  .offers { background: var(--surface); border: 1px solid var(--ring); border-radius: 10px; padding: 16px 18px; font-size: 13.5px; color: var(--ink-2); line-height: 1.6; }
 
   footer { font-size: 12.5px; color: var(--muted); line-height: 1.6; border-top: 1px solid var(--grid); padding-top: 16px; }
   footer code { font-family: var(--mono); font-size: 11.5px; }
@@ -122,21 +121,22 @@
 <div class="wrap">
   <header>
     <div class="eyebrow">Fleet Underwrite</div>
-    <h1>Indianapolis — Run 2026-11-22</h1>
+    <h1>Indianapolis — Run 2026-11-29</h1>
     <div class="meta">
-      <span class="chip">2 new underwrites completed this run (1814 New St, 129 Bridgeport Rd) — both KILL at ask, ROI −32.6% to −37.9%. A 3rd candidate (848 N Oxford St) was disqualified pre-underwrite: it turned out to be a 4-unit quadruplex (MLS 22098033), not an SFR — the flip ARV/MAO framework does not apply and no honest MAO could be computed, so no number is shown for it</span>
-      <span class="chip">Network policy blocker persists for a 2nd straight run: WebFetch is denied (network-policy, not site 403) for every external host attempted — redfin.com, fred.stlouisfed.org, zumper.com, indianapolis.craigslist.org, fsbo.com, the Tolemi land-bank map, liveauctions.govease.com, auction.com, hubzu.com, movoto.com, houzeo.com, century21.com, homes.com, zillow.com. This run attempted to fix it via an environment allowlist update request — refused automatically because no human is present on an unattended scheduled run. WebSearch worked normally and is the sole data source again this run; every figure is tagged CONFIRMED (search-snippet-observed) or ASSUMPTION, never fabricated or silently backfilled</span>
-      <span class="chip">Off-market/distress sweep: zero usable candidates again — Craigslist FSBO, Tolemi/Vacant-to-Vibrant, GovEase Marion County Sheriff sale list, Auction.com, and Hubzu are all unreachable and WebSearch surfaced no address-level inventory for any of them. Confirmed via indy.gov (not blocked) that 11/20/2026 was 2026's final sheriff sale and December has no sale — no imminent sheriff-sale candidates exist regardless. This remains the pipeline's biggest lost edge</span>
-      <span class="chip">Watchlist: 0/3 triggers fired. Butler, Draper and Churchman all remain well above (or, for Churchman, nowhere near land value vs.) their trigger thresholds. New this run: 123 S Butler Ave now also appears on a Redfin Indiana-foreclosures aggregate page — a status change worth a closer look next cycle, though no reliable current price was confirmed</span>
-      <span class="chip">Process catch this run: the original scout lead for candidate #3 carried a bad address/price ("7440 Radburn," $220,000) with zero corroboration anywhere. Red-team resolved it to the real listing — 129 Bridgeport Rd, $180,000 — before underwriting, which still kills decisively (MAO ≈$21,850 vs $180,000 ask) but on the correct numbers</span>
+      <span class="chip">3 new underwrites completed this run (3111 Station St, 2465 Bond St, 1420 N Denny St) — all 3 KILL at ask, and for the first time in this pipeline's history, all 3 carry a NEGATIVE MAO: no price, not even $0, clears the deal under any of them this week</span>
+      <span class="chip">Network policy blocker persists for a 3rd straight run: WebFetch/outbound HTTPS denied (network-policy, not site 403) for every external host attempted — redfin.com, zillow.com, homes.com, estately.com, c21scheetz.com, exprealty.com, landwatch.com, fred.stlouisfed.org, indianapolis.craigslist.org, fsbo.com, the Tolemi land-bank map, liveauctions.govease.com. This run again requested an environment allowlist update for the needed hosts — again refused automatically because no human is present on an unattended scheduled run. WebSearch worked normally and is the sole data source again; every figure is tagged CONFIRMED (search-snippet-observed) or ASSUMPTION, never fabricated or silently backfilled</span>
+      <span class="chip">Off-market/distress sweep: zero usable candidates for a 3rd straight run — Craigslist FSBO, Tolemi/Vacant-to-Vibrant, GovEase Marion County Sheriff/tax sale lists, Auction.com, and Hubzu are all DNS-unreachable this run and WebSearch surfaced no address-level inventory for any of them. This remains the pipeline's biggest lost edge — the retail-only candidate pool this week is the direct cause of the uniformly low ARVs (~$115K base across all 3) that trip the $50,000 minimum-profit floor below</span>
+      <span class="chip">Process catch this run: 1420 N Denny St's scout lead claimed "$40,000, vacant lot + 2bd house" — the real listing (found by the underwriter) is a single-parcel $59,900 2bd/1ba house with no separate lot. 2465 Bond St carries an unresolved 2x square-footage conflict across sources (1,078 vs 1,946 sqft) that was never reconciled and should disqualify it from confident underwriting regardless of the math below</span>
+      <span class="chip">Structural finding (new this run, worth carrying forward): all 3 candidates' ARV_base landed near $115,000 — low enough that the MAO formula's dollar floor, max($50,000, 0.12×ARV), dominates over the 70%-rule constraint and makes the deal unwinnable almost regardless of price or rehab accuracy. Recommend next run's screen actively filter OUT sub-$150K-ARV candidates unless rehab is confirmed light, since the $50K floor cannot mathematically be cleared on a $115K ARV once any real rehab is added</span>
+      <span class="chip">Watchlist: 0/3 triggers fired. Butler, Draper and Churchman all remain well above (or, for Churchman, nowhere near land value vs.) their trigger thresholds; Harlan St continues to support a retail, not teardown, read of the Churchman block</span>
     </div>
   </header>
 
   <div class="tiles">
-    <div class="tile"><div class="label">Underwritten</div><div class="value">2 <span style="font-size:14px;color:var(--muted)">(+1 disqualified)</span></div><div class="sub">New St · Bridgeport Rd · (Oxford St — not an SFR, excluded)</div></div>
-    <div class="tile"><div class="label">Verdicts</div><div class="value crit">2 KILL</div><div class="sub">0 renegotiate · 0 survive · both carry a thin MAO, confidence LOW</div></div>
-    <div class="tile"><div class="label">Best ROI at ask</div><div class="value crit">−32.6%</div><div class="sub">1814 New St — still far below the 10–12% walk-away floor</div></div>
-    <div class="tile"><div class="label">Base-case loss avoided</div><div class="value ok">≈ $220K</div><div class="sub">Sum of |spread| @ ask across the 2 underwritten properties</div></div>
+    <div class="tile"><div class="label">Underwritten</div><div class="value">3</div><div class="sub">Station St · Bond St · Denny St</div></div>
+    <div class="tile"><div class="label">Verdicts</div><div class="value crit">3 KILL</div><div class="sub">0 renegotiate · 0 survive · all 3 carry a NEGATIVE MAO, confidence LOW</div></div>
+    <div class="tile"><div class="label">Best ROI at ask</div><div class="value crit">−24.1%</div><div class="sub">1420 N Denny St — still far below the 10–12% walk-away floor</div></div>
+    <div class="tile"><div class="label">Base-case loss avoided</div><div class="value ok">≈ $232K</div><div class="sub">Sum of |spread| @ ask across the 3 underwritten properties</div></div>
   </div>
 
   <section>
@@ -148,35 +148,34 @@
         </tr></thead>
         <tbody>
           <tr>
-            <td class="txt">1</td><td class="txt">1814 New St <span class="zip">46203 Bates-Hendricks/Fountain Square · 2bd/1-2ba, sqft disputed (1,216 vs 1,540), 3 price cuts over 11mo</span></td>
-            <td>$190,000</td><td>$210,000</td><td>$75,000</td><td>$286,750</td>
-            <td class="neg">−$93,550</td><td class="neg">−32.6%</td><td class="neg">≈$63,250</td>
+            <td class="txt">1</td><td class="txt">1420 N Denny St <span class="zip">46201 Bates-Hendricks/Little Flower · 2bd/1ba, 750sqft — scout's "$40K + vacant lot" claim was wrong, corrected to real $59,900 single-lot listing</span></td>
+            <td>$59,900</td><td>$115,000</td><td>$68,000</td><td>$139,473</td>
+            <td class="neg">−$33,673</td><td class="neg">−24.1%</td><td class="neg">≈−$14,573</td>
             <td class="txt"><span class="pill conf">LOW</span></td><td class="txt"><span class="pill kill">✕ KILL</span></td>
           </tr>
           <tr>
-            <td class="txt">2</td><td class="txt">129 Bridgeport Rd <span class="zip">46231 · 1,254sqft, built 1940, interior gutted, as-is — scout's original address/price were wrong, corrected here</span></td>
-            <td>$180,000</td><td>$225,000</td><td>$121,250</td><td>$333,153</td>
-            <td class="neg">−$126,153</td><td class="neg">−37.9%</td><td class="neg">≈$21,850</td>
+            <td class="txt">2</td><td class="txt">3111 Station St <span class="zip">46218 Martindale-Brightwood · 2bd/1ba, 776sqft, built 1946 — asking price itself unconfirmed this run, backed into from a snippet</span></td>
+            <td>$105,000</td><td>$115,000</td><td>$63,000</td><td>$182,655</td>
+            <td class="neg">−$76,855</td><td class="neg">−42.1%</td><td class="neg">≈−$12,655</td>
+            <td class="txt"><span class="pill conf">LOW</span></td><td class="txt"><span class="pill kill">✕ KILL</span></td>
+          </tr>
+          <tr>
+            <td class="txt">3</td><td class="txt">2465 Bond St <span class="zip">46208 · sqft conflicts 2x across sources (1,078 vs 1,946) — unresolved, treat as a disqualifying data-integrity issue on its own</span></td>
+            <td>$72,500</td><td>$115,000</td><td>$133,800</td><td>$226,792</td>
+            <td class="neg">−$120,992</td><td class="neg">−53.4%</td><td class="neg">≈−$89,292</td>
             <td class="txt"><span class="pill conf">LOW</span></td><td class="txt"><span class="pill kill">✕ KILL</span></td>
           </tr>
         </tbody>
       </table>
     </div>
-    <p style="font-size:12.5px;color:var(--ink-2)">848 N Oxford St is intentionally omitted from this table: it resolved to a 4-unit quadruplex (MLS 22098033) with 3 mutually-conflicting ask prices ($259,900/$269,900/$289,900) and a sub-1.0 third-party DSCR (0.94) flag — the SFR flip model (ARV comp resale, 70% rule, 0.92×ARV net sale) does not apply to it, and producing a number here would mean inventing one. Both ARVs above are zip/neighborhood-anchored WebSearch-snippet estimates, not directly-fetched sold comps (sold pages are network-blocked this run).</p>
+    <p style="font-size:12.5px;color:var(--ink-2)">All 3 ARVs above are zip/neighborhood-anchored WebSearch-snippet estimates, not directly-fetched sold comps — no closed-sale comp page was retrievable this run for any of the 3 properties (sold-comp pages are network-blocked). Treat every ARV as ASSUMPTION, not retrieved evidence.</p>
   </section>
 
   <section>
-    <h2>Offer candidates — two thin lowballs, neither a confident lead</h2>
+    <h2>Offer candidates — none this week</h2>
     <div class="offers">
-      <table>
-        <thead><tr><th class="txt">Address</th><th class="txt">Offer zone</th><th class="txt">MAO</th><th class="txt">Walk-away</th><th class="txt">Seller situation</th><th class="txt">Why they might transact</th></tr></thead>
-        <tbody>
-          <tr><td class="txt">1814 New St</td><td class="txt">$50,000–$58,000</td><td class="txt">≈$63,250</td><td class="txt">≈$65,000</td><td class="txt">Standard owner listing, no confirmed REO/estate/hardship — 3 price cuts over 11 months (12/18/25 → 3/12/26)</td><td class="txt">11 months on market with repeated cuts is genuine seller fatigue, but no confirmed forced-sale deadline — treat as a volume lowball, not a hot lead</td></tr>
-          <tr><td class="txt">129 Bridgeport Rd</td><td class="txt">$18,000–$30,000</td><td class="txt">≈$21,850</td><td class="txt">≈$30,000</td><td class="txt">Unconfirmed — appears to be a standard investor-marketed as-is/gutted listing, not confirmed distress; only ~3 days on market per one snippet</td><td class="txt">No forced-sale signal found; the ask-to-MAO gap (~$158K) is too wide for a credible negotiation — recommend dropping this from active outreach rather than spending volume on it</td></tr>
-        </tbody>
-      </table>
+      None of the 3 underwritten properties, and none of the 4 watchlist properties (no triggers fired), produce a usable MAO this week. Under the formula <code>MAO = min(0.70×ARV_base − rehab_used, ARV_base − rehab_used − fixed_costs − max($50,000, 0.12×ARV_base))</code>, all 3 ARV_base estimates landed near $115,000 — low enough that the $50,000 dollar floor dominates and drives MAO negative even before rehab cost is debated. This is a genuine "nothing works at any price this week" result, not a reporting gap: 1420 N Denny St (≈−$14,573), 3111 Station St (≈−$12,655), 2465 Bond St (≈−$89,292). None are being sent to outreach.
     </div>
-    <p style="font-size:13.5px;color:var(--ink-2)">848 N Oxford St produces no offer line: with no computable ARV there is no honest MAO, and a quadruplex needs a cap-rate/DSCR rental underwrite, not a flip underwrite, before any number can be offered against it.</p>
   </section>
 
   <section>
@@ -185,10 +184,10 @@
       <table>
         <thead><tr><th class="txt">Address</th><th class="txt">Trigger</th><th class="txt">Current status</th><th class="txt">Fired?</th></tr></thead>
         <tbody>
-          <tr><td class="txt">123 S Butler Ave 46219</td><td class="txt">Re-enters below $60,000</td><td class="txt">Conflicting records ($159,900–$225,000 range across sources, 431+ DOM on one snapshot); now also surfaced on a Redfin Indiana-foreclosures aggregate page — status-change worth watching, no reliable current price confirmed</td><td class="txt">No</td></tr>
-          <tr><td class="txt">1613 Draper St 46203</td><td class="txt">Re-enters below $50,000</td><td class="txt">Active ~$149,900 (also shown $169,900 across sources), 68 DOM — well above $50,000</td><td class="txt">No</td></tr>
-          <tr><td class="txt">1152 Churchman Ave 46203</td><td class="txt">Re-enters near land value</td><td class="txt">Active $199,900, 236 DOM, ~3,212sqft (one conflicting stale snapshot shows $315,000/Pending — not reconciled, likely wrong vintage). Not judged near land value either way</td><td class="txt">No</td></tr>
-          <tr><td class="txt">1138 Harlan St</td><td class="txt">Block test for Churchman (context, not a trigger)</td><td class="txt">Active-looking $211,000 listing (3bd/2ba, 2,240sqft, MLS 22115570) — continues to support a retail, not teardown, read of the block</td><td class="txt">n/a — context only</td></tr>
+          <tr><td class="txt">123 S Butler Ave 46219</td><td class="txt">Re-enters below $60,000</td><td class="txt">Conflicting records ($159,900–$225,000 range across sources, 431+ DOM on one snapshot) — well above $60,000 regardless of which figure is current</td><td class="txt">No</td></tr>
+          <tr><td class="txt">1613 Draper St 46203</td><td class="txt">Re-enters below $50,000</td><td class="txt">Active ~$149,900 (reduced from $169,900), 68 DOM — well above $50,000</td><td class="txt">No</td></tr>
+          <tr><td class="txt">1152 Churchman Ave 46203</td><td class="txt">Re-enters near land value</td><td class="txt">Conflicting records (one stale "Pending" snapshot vs. an active $199,900, reduced from $279,900, 236 DOM) — not judged near land value either way</td><td class="txt">No</td></tr>
+          <tr><td class="txt">1138 Harlan St</td><td class="txt">Block test for Churchman (context, not a trigger)</td><td class="txt">Active-looking $211,000 listing (3bd/2ba, ~2,240sqft, MLS 22115570) — continues to support a retail, not teardown, read of the block</td><td class="txt">n/a — context only</td></tr>
         </tbody>
       </table>
     </div>
@@ -208,11 +207,11 @@
   </section>
 
   <footer id="footer-text">
-    Model: all_in = purchase + rehab_used (likely, +25% contingency given little-to-zero interior evidence on both properties this run) + 1.5% buy closing + holding (~$6K/yr scaled to hold_months) + hard-money financing (2 pts + 11% APR, 80% LTC on price+rehab). net_sale = 0.92 × base ARV; spread = net_sale − all_in; ROI = spread ÷ all_in; MAO = min(0.70×ARV_base − rehab_used, ARV_base − rehab_used − fixed costs − max($50,000, 0.12×ARV_base)).
+    Model: all_in = purchase + rehab_used (likely, +25–28% contingency given little-to-zero interior evidence on all 3 properties this run) + 1.5% buy closing + holding (~$6K/yr scaled to hold_months) + hard-money financing (2 pts + 11% APR, 80% LTC on price+rehab). net_sale = 0.92 × base ARV; spread = net_sale − all_in; ROI = spread ÷ all_in; MAO = min(0.70×ARV_base − rehab_used, ARV_base − rehab_used − fixed costs − max($50,000, 0.12×ARV_base)).
     <br><br>
-    <strong>Environment constraint this run (2nd straight week):</strong> WebFetch and raw outbound HTTPS were denied for every external host attempted — the same empty-allowlist condition as last run. This run tried to fix it directly (an environment network-allowlist update request naming the needed hosts) but it was refused automatically: changing the environment needs a live human approval that an unattended scheduled run cannot provide. WebSearch worked normally throughout and was the sole data source; every market, comp, rent, and watchlist figure above carries a cited source and is tagged CONFIRMED (snippet-observed) or ASSUMPTION, never presented as a verified comp. <strong>Fix:</strong> start this routine with "Run now" once and approve the allowlist request when it appears, or add the hosts directly in this environment's network settings.
+    <strong>Environment constraint this run (3rd straight week):</strong> WebFetch and raw outbound HTTPS were denied for every external host attempted — the same empty-allowlist condition as the prior two runs. This run again tried to fix it directly (an environment network-allowlist update request naming the needed hosts) but it was refused automatically: changing the environment needs a live human approval that an unattended scheduled run cannot provide. WebSearch worked normally throughout and was the sole data source; every market, comp, rent, and watchlist figure above carries a cited source and is tagged CONFIRMED (snippet-observed) or ASSUMPTION, never presented as a verified comp. <strong>Fix:</strong> start this routine with "Run now" once and approve the allowlist request when it appears, or add the hosts directly in this environment's network settings (indianapolis.craigslist.org, fsbo.com, indianapolis-in-publicity.tolemi.com, liveauctions.govease.com, fred.stlouisfed.org, redfin.com, zillow.com, homes.com, estately.com, movoto.com, houzeo.com, c21scheetz.com).
     <br><br>
-    <strong>Why each dies, in one line:</strong> <em>1814 New St</em> — resolved ask ($190,000) is well-corroborated, but the only usable closed comp is a single, weakly-matched sale ($257,500, zip/sqft unconfirmed); spec conflicts across sources (1,216 vs 1,540 sqft, 1–2 baths, three different build years) suggest possible listing-record contamination, and even the conservative $210,000 base ARV can't absorb a $75,000 remote-estimated rehab plus carry — this is the third property in the same Bates-Hendricks/Fountain Square pocket (after the Aug-01 Draper and Churchman kills) to die decisively at ask, a pattern worth a sanity check against an actual flip-exit sale in this pocket next run, which WebFetch being blocked prevented here. <em>129 Bridgeport Rd</em> — the scout's original lead for this address had the wrong street name and a $40,000-high price; corrected to the real listing, it still dies by a wide margin: zero closed comps exist within 0.5mi/6mo (ARV is zip-level inference, not retrieved comps), the "interior gutted" 1940-era structure carries real foundation/structural risk beyond the 25% contingency, and at only ~3 days on market there is no distress signal — this looks like a fresh investor-marketed listing, not a motivated seller, undercutting the whole off-market edge thesis.
+    <strong>Why each dies, in one line:</strong> <em>1420 N Denny St</em> — the scout's original lead was simply wrong (claimed a bundled vacant lot and a $40,000 price; the real listing is a single 750sqft house at $59,900), and even on the corrected numbers a $115,000 ARV can't absorb a $68,000 remote-estimated rehab on a 1941-built home with no matched comps. <em>3111 Station St</em> — the asking price itself was never confirmed by any source this run (backed into from an unconfirmed $/sqft snippet), and even taking it at face value, a $115,000 neighborhood-anchored ARV sits below the combined cost of acquisition, a 28%-contingency rehab, and carry — this is a scale problem (ARV too low relative to the $50,000 minimum-profit floor), not just a price problem. <em>2465 Bond St</em> — carries an unresolved 2x square-footage conflict (1,078 vs 1,946 sqft) across sources that this run could not reconcile; even using the better-sourced 1,946sqft figure, rehab alone ($133,800) exceeds the ask by nearly double, and MAO is the most negative of the three by a wide margin.
     <br><br>
     <strong>Discord post:</strong> see run notes — attempted via curl to the configured webhook under the same network restriction that blocked WebFetch above; result reported separately. Public dashboard mirror: <code>https://mixupmarketing7.github.io/deal-boards/dashboard.html</code>. Built by the MONEYBALL pipeline (scout → underwrite → red-team → report).
   </footer>
@@ -224,27 +223,36 @@
 /* FLEET_DATA — regenerated by each weekly cron run */
 const FLEET_DATA = [
   {
-    addr: "1814 New St", zip: "46203",
-    ask: 190000, rehab: 75000, carry: 21750, selling: 16800,
-    arv: { down: 185000, base: 210000, up: 245000 },
-    offer: "$50,000–$58,000", mao: "≈$63,250", walk: "≈$65,000",
-    loss: 93550,
-    why: "Resolved ask of $190,000 is the best-corroborated figure this run (MLS #22076908 price history: $200,000→$195,000→$190,000 over 12/18/25–3/12/26), but everything downstream of it is thin. Only one usable closed comp was found (341 E Morris St, $257,500, zip/sqft unconfirmed), so the $210,000 base ARV is a judgment call set well below that single comp rather than a true comp-mean estimate. Spec data conflicts across sources — 1,216 vs. 1,540/1,540 sqft, 1 vs. 2 full baths, and three different build years (1900/1955/1992) for the same address — which is itself a red flag for listing-record contamination and was not resolved this run (no live MLS/county pull possible). Rehab is 100% remote-estimated at $60,000 likely with 25% contingency ($75,000 used) given zero interior evidence. Even granting the fresh multi-cut-as-fatigue-signal read, a $190,000 ask plus that rehab and carry stack overshoots the conservative ARV by $93,550. This is the third property in the same Bates-Hendricks/Fountain Square pocket (after the Aug-01 Draper and Churchman kills) to die decisively at ask — worth checking against an actual flip-exit sale in this pocket next run, which WebFetch being blocked prevented here.",
-    findings: "Red-teamed LOW confidence — single weakly-matched comp, unresolved spec/address-record conflicts, 3rd straight pocket-wide kill", gaps: 7
+    addr: "1420 N Denny St", zip: "46201",
+    ask: 59900, rehab: 68000, carry: 11572, selling: 9200,
+    arv: { down: 90000, base: 115000, up: 140000 },
+    offer: "none viable", mao: "≈−$14,573", walk: "≈$18,000 (still below ask)",
+    loss: 33673,
+    why: "The scout's original lead for this address claimed '$40,000, vacant lot + 2bd house needing extensive repairs.' The underwriter found no evidence of a separate vacant lot anywhere — the real, current listing is a single 0.14-acre parcel with a 750sqft 2bd/1ba house built 1941, asking $59,900. No closed comp matching this size/age was found within 0.5mi/6mo (only a duplex sale, a new-construction deed-restricted sale, and a broad area median — none comparable), so the $115,000 base ARV is a judgment call, not a retrieved comp mean. Rehab is 100% remote-estimated at $54,500 likely, pushed to $68,000 with 25% contingency given zero interior evidence and plausible knob-and-tube/foundation risk at this age. Even on the corrected, lower ask, the deal is $33,673 underwater at ask, and the MAO is negative once the $50,000 minimum-profit floor is applied — meaning no price, including $0, clears the bar under this ARV.",
+    findings: "Red-teamed LOW confidence — scout data was factually wrong and had to be corrected, zero matched comps, ARV too low to ever clear the $50K floor", gaps: 6
   },
   {
-    addr: "129 Bridgeport Rd", zip: "46231",
-    ask: 180000, rehab: 121250, carry: 31903, selling: 18000,
-    arv: { down: 205000, base: 225000, up: 245000 },
-    offer: "$18,000–$30,000", mao: "≈$21,850", walk: "≈$30,000",
-    loss: 126153,
-    why: "This candidate entered the pipeline on a bad data point: the original scout lead cited '7440 Radburn' at $220,000, an address with zero corroboration anywhere. Red-team resolved the real listing to 129 Bridgeport Rd (MLS #MBR22098954, Ferris Property Group) at a confirmed $180,000 ask before underwriting — 1,254sqft, built 1940, interior gutted, sold strictly as-is. No closed comp inside 0.5mi/6mo was found; the $225,000 base ARV is inferred from 46231's declining zip median (~$254–266K) haircut hard for the subject's small size and condition, not from a retrieved sold comp — a real data gap, not a stale-but-usable comp. 'Interior gutted' on a 1940-built home points to a heavy/structural rehab tier: $97,000 likely across roof/HVAC/electrical/plumbing/kitchen/bath/structural allowance, pushed to $121,250 with 25% contingency for the foundation/structural unknowns a gut job this old typically hides. At only ~3 days on market per one snippet, there is no distress signal — this reads as a freshly-listed investor pitch, not a motivated seller, which undercuts the 'off-market edge' thesis this pipeline is built on. The resulting MAO (~$21,850) sits roughly $158,000 below ask — too wide a gap for any plausible comp or rehab error to close, and too wide to be a credible negotiation target this week.",
-    findings: "Red-teamed LOW confidence on inputs, HIGH confidence on verdict — zero closed comps in window, structural risk beyond contingency, no distress signal, scout's original address/price were wrong", gaps: 6
+    addr: "3111 Station St", zip: "46218",
+    ask: 105000, rehab: 63000, carry: 14655, selling: 9200,
+    arv: { down: 95000, base: 115000, up: 135000 },
+    offer: "none viable", mao: "≈−$12,655", walk: "no price clears",
+    loss: 76855,
+    why: "The $105,000 asking price used here is itself an ASSUMPTION, backed into from an unconfirmed '$141/sqft × 776sqft' snippet — no source this run stated a current price, 'estate sale,' or 'court approval' claim directly for this exact address. The only comp data found was a neighborhood-median figure (Martindale-Brightwood, ~$138,000, undated, no address-level detail) with three 'sold' flags nearby that carried no price or close date — a hard data gap, not a widened-radius workaround. ARV base ($115,000) is scaled down from that median to reflect the subject's small 776sqft size, not comp-derived. The core problem is structural, not just pricing: even a $0 purchase price can't generate the formula's required $50,000 minimum dollar profit against a $115,000 ARV once a 28%-contingency rehab and carry are counted — this ARV tier cannot clear the bar regardless of negotiation.",
+    findings: "Red-teamed LOW confidence — asking price and listing claims unconfirmed by any source, comp set is neighborhood-median only, no price clears given the ARV ceiling", gaps: 7
+  },
+  {
+    addr: "2465 Bond St", zip: "46208",
+    ask: 72500, rehab: 133800, carry: 20492, selling: 9200,
+    arv: { down: 95000, base: 115000, up: 140000 },
+    offer: "none viable", mao: "≈−$89,292", walk: "no price clears",
+    loss: 120992,
+    why: "This candidate carries an unresolved 2x square-footage conflict: one source (RateMyAgent, with two prior confirmed sale records at $15,000 in 2019 and $22,000 in 2020) shows 1,946sqft; the original scout snippet said 1,078sqft. The two feed very different rehab totals ($133,800 vs. ~$74,100 with contingency) and this run could not reconcile which is correct — that alone should disqualify confident underwriting regardless of the math. Using the better-sourced 1,946sqft figure, likely-case rehab across all trades totals $107,030, pushed to $133,800 with 25% contingency given zero interior evidence — nearly double the $72,500 ask on its own. No closed, dated, address-matched comp was found within 0.5mi/6mo; ARV base ($115,000) is modeled from a bimodal, wide-dispersion zip (sales from ~$90K to $500K+) and the subject's own rock-bottom 2019/2020 sale history. This is the most decisive kill of the 3 — MAO is negative by nearly $90,000.",
+    findings: "Red-teamed LOW confidence, HIGH confidence on verdict — unresolved 2x sqft conflict, no matched comps, rehab alone exceeds ask", gaps: 8
   }
 ];
 /* /FLEET_DATA */
 
-const fmt = n => "$" + Math.round(n).toLocaleString("en-US");
+const fmt = n => (n < 0 ? "−$" : "$") + Math.round(Math.abs(n)).toLocaleString("en-US");
 const cards = document.getElementById("cards");
 const tip = document.getElementById("tip");
 
@@ -269,7 +277,7 @@ for (const d of FLEET_DATA) {
       <div><div class="l">Offer zone</div><div class="v">${d.offer}</div></div>
       <div><div class="l">MAO</div><div class="v">${d.mao}</div></div>
       <div><div class="l">Walk-away</div><div class="v">${d.walk}</div></div>
-      <div><div class="l">Base-case loss @ask</div><div class="v" style="color:var(--critical)">−${fmt(d.loss)}</div></div>
+      <div><div class="l">Base-case loss @ask</div><div class="v" style="color:var(--critical)">${fmt(-d.loss)}</div></div>
     </div>
     <div class="viz">
       <div class="rowlabel">Total cost at ask — ${fmt(total)}</div>
@@ -282,7 +290,7 @@ for (const d of FLEET_DATA) {
         <div class="ticklabel" style="left:${pc(d.arv.base)}">base</div>
         <div class="ticklabel" style="left:${pc(total)}; color:var(--critical)">cost</div>
       </div>
-      <div class="lossnote">Cost overshoots base ARV by ${fmt(total - d.arv.base)} → spread −${fmt(d.loss)} at ask</div>
+      <div class="lossnote">Cost overshoots base ARV by ${fmt(total - d.arv.base)} → spread ${fmt(-d.loss)} at ask</div>
       <div class="axis"><span style="left:0%">$0</span><span style="left:${pc(max/2)}">${fmt(max/2)}</span><span style="left:99%">${fmt(max)}</span></div>
     </div>
     <div class="whykill"><span class="icon">✕</span><span>${d.why}</span></div>
