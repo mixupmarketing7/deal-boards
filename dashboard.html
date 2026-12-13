@@ -1,4 +1,4 @@
-<!doctype html><html><head><meta name="robots" content="noindex,nofollow"><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!doctype html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Fleet Dashboard</title></head><body>
 <title>Fleet Underwrite — Indianapolis</title>
 <style>
   :root {
@@ -122,21 +122,21 @@
 <div class="wrap">
   <header>
     <div class="eyebrow">Fleet Underwrite</div>
-    <h1>Indianapolis — Run 2026-12-06</h1>
+    <h1>Indianapolis — Run 2026-12-13</h1>
     <div class="meta">
-      <span class="chip">3 new underwrites this run (1154 Bacon St, 3458 N Kenwood Ave, 425 N Grant Ave) — all 3 KILL at ask on ROI, but 1154 Bacon St is this pipeline's first OFFER CANDIDATE in 4 runs: spread is thinly positive (+$15,321, 6.4% ROI) and MAO ≈$149,000 (16% below ask). The other two carry a negative/near-zero MAO.</span>
-      <span class="chip">Network policy blocker persists for a 4th straight run: this session's cloud environment has an EMPTY network allowlist, so direct fetch/WebFetch to every needed host (Redfin, Zillow, FRED, Zumper, Craigslist, Tolemi land-bank map, GovEase, Auction.com, Hubzu, Movoto, Houzeo) was refused at the network layer, not by site 403s. This run again asked the environment to allowlist those hosts by name — refused automatically because no human was present to approve it on an unattended scheduled run. WebSearch worked normally and was the sole data source; every figure below is tagged CONFIRMED (search-snippet-observed, source given) or ASSUMPTION — never fabricated or silently backfilled. <strong>This needs a human to fix once, live.</strong></span>
-      <span class="chip">Off-market/distress sweep: zero usable candidates for a 4th straight run. Craigslist FSBO, the Tolemi/Vacant-to-Vibrant map, GovEase's Marion County sheriff &amp; tax-sale lists, Auction.com, and Hubzu are all unreachable by direct fetch; WebSearch could not even confirm GovEase hosts a Marion County sheriff sale page, and surfaced zero address-level off-market inventory. This remains the pipeline's single biggest lost edge.</span>
-      <span class="chip">Data-integrity catch: 3458 N Kenwood Ave's own listing sources disagree on BOTH ask price ($140,000 / $165,000 / $170,000 / a stale $209,900) and square footage (2,110 / 1,474 / 1,356 sqft) across four pages — used the lower, two-source-agreed figures as the working case, but the conflict itself is a red flag pending direct MLS confirmation. 425 N Grant Ave (bank-owned, $99,900) has no confirmed bed/bath/sqft anywhere — remote-estimated at 1,100 sqft; a walkthrough will move this materially.</span>
-      <span class="chip">Watchlist: 0/4 triggers fired. 123 S Butler Ave's own sources conflict ($159,900–$215,000) but neither figure is near the $60,000 trigger. 1613 Draper St ($149,900) and 1152 Churchman Ave ($199,900) sit well above their trigger thresholds. 1138 Harlan St ($211,000, unconfirmed MLS 22115570) continues to support a retail, not teardown, read of the Churchman block.</span>
+      <span class="chip">3 new underwrites this run (5915 E Shimer Ave, 2594 Saint Paul St, 1826 Tallman Ave) — all 3 KILL at ask. Worst week yet: unlike last run's 1154 Bacon St (thinly positive spread), none of this week's three clears even a nominal MAO with conviction — Saint Paul St's MAO survives red-teaming at only ≈$7,300 (down from $24,065 pre-red-team), Tallman Ave's MAO is negative under its stated (conservative) specs and only turns positive (≈+$18,600) if an unresolved square-footage conflict resolves upward, and Shimer Ave's MAO is negative at every ARV tier tested, including upside — no price works there.</span>
+      <span class="chip">Network policy blocker persists this run: direct WebFetch/fetch to redfin.com, fred.stlouisfed.org, zumper.com, indianapolis-in-publicity.tolemi.com (DMD land bank), and liveauctions.govease.com (Marion County sheriff + tax sale) all failed at the network layer (DNS/host not allowlisted), not from site-side 403s. WebSearch snippets were the fallback for all of these and are flagged throughout. This is a recurring block — worth a human adding these hosts to the environment's network allowlist once, live.</span>
+      <span class="chip">Off-market/distress sweep: effectively dark again this run. Tolemi land-bank inventory, GovEase sheriff-sale list, GovEase tax-sale advertising list, and Craigslist FSBO were all unreachable by direct fetch, and WebSearch surfaced no live address-level inventory for any of them (only a stale, already-passed third-party sheriff-sale reference). Auction.com showed one auction (3648 Lowry Rd) whose window had already closed ~3 months before this run — excluded as stale, not usable. This remains the pipeline's single biggest lost edge, two runs running.</span>
+      <span class="chip">Data-integrity catch: 1826 Tallman Ave's own listing sources disagree on both bed count (2 vs 3) and square footage (896 vs 1,096) — underwritten on the more conservative 2bd/896sqft case per the routine's rule, with a sensitivity check showing the verdict is NOT robust to this conflict (resolves it as the single highest-value next action on this address, above a full walkthrough).</span>
+      <span class="chip">Watchlist: 0/4 triggers fired, all four addresses unchanged in ask price from last run. One notable shift: 1138 Harlan St (the Churchman block-test reference) now shows 9 DOM instead of previously-unconfirmed — a recent relist, still active, still supporting a retail (not teardown) read of the Churchman block.</span>
     </div>
   </header>
 
   <div class="tiles">
-    <div class="tile"><div class="label">Underwritten</div><div class="value">3</div><div class="sub">Bacon St · Kenwood Ave · Grant Ave</div></div>
-    <div class="tile"><div class="label">Verdicts</div><div class="value crit">3 KILL</div><div class="sub">1 offer candidate at MAO (Bacon St) · 2 with negative/near-zero MAO · confidence LOW on all 3</div></div>
-    <div class="tile"><div class="label">Best ROI at ask</div><div class="value">6.4%</div><div class="sub">1154 Bacon St — thinly positive spread, still below the 10–12% walk-away floor</div></div>
-    <div class="tile"><div class="label">Exposure avoided</div><div class="value ok">≈ $166K</div><div class="sub">Sum of |spread| @ask across Kenwood Ave + Grant Ave (Bacon St excluded — it's a thin-margin kill, not a loss)</div></div>
+    <div class="tile"><div class="label">Underwritten</div><div class="value">3</div><div class="sub">Shimer Ave · Saint Paul St · Tallman Ave</div></div>
+    <div class="tile"><div class="label">Verdicts</div><div class="value crit">3 KILL</div><div class="sub">0 clean offer candidates this week · 2 carry a nominal/contingent MAO near land value · 1 negative at every ARV tier · confidence LOW-MED on all 3</div></div>
+    <div class="tile"><div class="label">Best ROI at ask</div><div class="value crit">−36.5%</div><div class="sub">2594 Saint Paul St — least-bad of the three, still far below the 10–12% walk-away floor</div></div>
+    <div class="tile"><div class="label">Exposure avoided</div><div class="value ok">≈ $288K</div><div class="sub">Sum of |spread| @ask across all three — no thin-profit exception this week</div></div>
   </div>
 
   <section>
@@ -148,35 +148,39 @@
         </tr></thead>
         <tbody>
           <tr>
-            <td class="txt">1</td><td class="txt">1154 Bacon St <span class="zip">46227 · 3bd/2ba, 2,125sqft, built 1945 — single-source ask, claimed 2025 partial remodel (new roof, 2023 furnace/AC) unverified</span></td>
-            <td>$178,000</td><td>$276,000</td><td>$44,000</td><td>$238,599</td>
-            <td class="pos">+$15,321</td><td class="pos">6.4%</td><td>$149,000</td>
-            <td class="txt"><span class="pill conf">LOW</span></td><td class="txt"><span class="pill kill">✕ KILL @ask</span> <span class="pill offer">OFFER @ MAO</span></td>
-          </tr>
-          <tr>
-            <td class="txt">2</td><td class="txt">3458 N Kenwood Ave <span class="zip">46208 · short sale · price conflicts $140K–$209.9K, sqft conflicts 1,356–2,110 across sources — working case $165K / 1,474sqft</span></td>
-            <td>$165,000</td><td>$147,000</td><td>$54,000</td><td>$237,615</td>
-            <td class="neg">−$102,007</td><td class="neg">−42.9%</td><td class="neg">≈$25,000</td>
+            <td class="txt">1</td><td class="txt">2594 Saint Paul St <span class="zip">46203 · 3bd/1ba, 1,102sqft, built 1958, "investor special" — DOM unconfirmed</span></td>
+            <td>$129,000</td><td>$149,000</td><td>$70,000</td><td>$215,875</td>
+            <td class="neg">−$78,795</td><td class="neg">−36.5%</td><td>$24,065 → ≈$7,300 red-teamed</td>
             <td class="txt"><span class="pill conf">LOW</span></td><td class="txt"><span class="pill kill">✕ KILL</span></td>
           </tr>
           <tr>
-            <td class="txt">3</td><td class="txt">425 N Grant Ave <span class="zip">46201 · bank-owned/REO · beds/baths/sqft unconfirmed anywhere — remote-estimated 1,100sqft</span></td>
-            <td>$99,900</td><td>$132,000</td><td>$69,000</td><td>$184,997</td>
-            <td class="neg">−$63,557</td><td class="neg">−34.4%</td><td class="neg">≈$0</td>
+            <td class="txt">2</td><td class="txt">1826 Tallman Ave <span class="zip">46218 · spec conflict 2bd/896sqft vs 3bd/1,096sqft — underwritten on the conservative case</span></td>
+            <td>$109,900</td><td>$90,000</td><td>$63,750</td><td>$188,717.50</td>
+            <td class="neg">−$105,917.50</td><td class="neg">−56.1%</td><td class="neg">−$28,400 (≈+$18,600 if specs resolve upward)</td>
+            <td class="txt"><span class="pill conf">MED</span></td><td class="txt"><span class="pill kill">✕ KILL</span></td>
+          </tr>
+          <tr>
+            <td class="txt">3</td><td class="txt">5915 E Shimer Ave <span class="zip">46219 · 2bd/1ba, 725sqft, built 1949, "investor special," 46 DOM</span></td>
+            <td>$109,000</td><td>$87,000</td><td>$59,375</td><td>$183,112.50</td>
+            <td class="neg">−$103,072.50</td><td class="neg">−56.3%</td><td class="neg">−$27,000 (negative at upside ARV too)</td>
             <td class="txt"><span class="pill conf">LOW</span></td><td class="txt"><span class="pill kill">✕ KILL</span></td>
           </tr>
         </tbody>
       </table>
     </div>
-    <p style="font-size:12.5px;color:var(--ink-2)">All 3 ARVs are zip/neighborhood-anchored WebSearch-snippet estimates set below the one comp found in each case, not directly-fetched closed-comp pages — no sold-comp page was retrievable this run (comp pages are network-blocked). Every comp set required forced widening beyond 0.5mi/6mo (recorded per property below). Treat every ARV as ASSUMPTION, not retrieved evidence.</p>
+    <p style="font-size:12.5px;color:var(--ink-2)">All 3 ARVs are comp-anchored but every comp set required forced widening beyond 0.5mi/6mo (recorded per property below) — no sold-comp page was directly fetchable this run (network-blocked); figures came via WebSearch snippets on syndicated brokerage pages. Treat every ARV as ASSUMPTION, not retrieved evidence. Saint Paul St's ARV/MAO shown twice: pre-red-team (underwriter) and post-red-team (adversarially corrected after an oversized, likely-renovated comp was identified and down-weighted).</p>
   </section>
 
   <section>
     <h2>Offer candidates</h2>
     <div class="offers">
-      <strong>1154 Bacon St, 46227</strong> — Offer zone $145,000–$150,000 | MAO ≈$149,000 | Walk-away $150,000 | Seller situation: ordinary retail listing (not confirmed distressed) | Why they might transact: asking $178,000 already prices at $84/sqft, well under the one zip comp found (301 E Epler Ave, $174/sqft, closed Jan 2026) — if the claimed 2025 partial remodel is real this reads as a fresh mispricing rather than a grind-to-retail seller. <strong>Confidence LOW</strong> — single-source price, single comp, unverified remodel claim. A walkthrough should precede any outreach; this is the pipeline's first offer candidate in 4 runs.
+      <strong>No clean offer candidate this week.</strong> All three new underwrites KILL at ask with double-digit-negative ROI; per the routine's rule ("only exclude when no price makes it work"), two of the three keep a nominal/contingent offer price far below ask rather than a hard exclude:
       <br><br>
-      <strong>3458 N Kenwood Ave &amp; 425 N Grant Ave</strong> — no viable offer this week. Kenwood Ave's MAO (≈$25,000) sits $115,000–$145,000 below every reported ask figure ($140K–$170K) — the gap is too large to bridge by negotiation alone, and the short-sale/lender-approval status adds friction on top. Grant Ave's MAO is negative-to-zero under the current remote-estimated rehab ($69,000); if a walkthrough shows light cosmetic-only scope (≈$25,000), MAO turns positive (≈$35,000–$40,000) and this becomes a live offer candidate — flagged as a watch, not excluded outright.
+      <strong>2594 Saint Paul St, 46203</strong> — Offer zone: near land value | MAO ≈$7,300 (red-team corrected down from the underwriter's $24,065 after excluding an oversized/likely-renovated comp) | Walk-away: N/A, ROI −36.5% at ask | Seller situation: ordinary retail "investor special" listing, no confirmed distress | Why they might transact: unclear — DOM and any price-cut history couldn't be confirmed this run, so there's no evidence of seller urgency. Treat as a long-shot, not a priority call.
+      <br><br>
+      <strong>1826 Tallman Ave, 46218</strong> — Offer zone: contingent on spec resolution | MAO ≈−$28,400 under the stated conservative specs (896sqft), flips to ≈+$18,600 if the true size is 1,096sqft (unresolved conflict) | Walk-away: N/A under base case | Seller situation: ordinary retail listing, one price cut ($119,900→$109,900), 74 DOM | Why they might transact: a cut plus 74 DOM shows some softness, but nothing distressed. <strong>Priority action: resolve the bed/sqft conflict (assessor record or walkthrough) before any outreach</strong> — it's the single variable that could move this from dead to marginally workable.
+      <br><br>
+      <strong>5915 E Shimer Ave, 46219</strong> — excluded outright. MAO is negative under both base ARV (−$27,010) and upside ARV (−$12,510) — no price between ask and zero clears the bar under any comp-set correction tested. This is the one true dead deal of the three.
     </div>
   </section>
 
@@ -186,10 +190,10 @@
       <table>
         <thead><tr><th class="txt">Address</th><th class="txt">Trigger</th><th class="txt">Current status</th><th class="txt">Fired?</th></tr></thead>
         <tbody>
-          <tr><td class="txt">123 S Butler Ave 46219</td><td class="txt">Re-enters below $60,000</td><td class="txt">Conflicting sources: one active listing at $215,000 (4bd/2ba, 2,086sqft); a separate, likely-stale snapshot at $159,900 (431 DOM). Neither is near $60,000.</td><td class="txt">No</td></tr>
-          <tr><td class="txt">1613 Draper St 46203</td><td class="txt">Re-enters below $50,000</td><td class="txt">Active $149,900 (cut from $169,900), 3bd/2ba, 1,372sqft, 68 DOM — well above $50,000.</td><td class="txt">No</td></tr>
-          <tr><td class="txt">1152 Churchman Ave 46203</td><td class="txt">Re-enters near land value</td><td class="txt">Active $199,900 (cut from $209,900; original list $279,900), 4bd/2ba, 3,212sqft, 236 DOM — not near land value.</td><td class="txt">No</td></tr>
-          <tr><td class="txt">1138 Harlan St</td><td class="txt">Block test for Churchman (context, not a trigger)</td><td class="txt">Active-looking $211,000 listing (3bd/2ba, ~2,240sqft, MLS 22115570, unconfirmed current status) — continues to support a retail, not teardown, read of the block.</td><td class="txt">n/a — context only</td></tr>
+          <tr><td class="txt">123 S Butler Ave 46219</td><td class="txt">Re-enters below $60,000</td><td class="txt">Unchanged from last run: conflicting sources, one active listing at $215,000 (4bd/2ba, 2,086sqft), a separate likely-stale snapshot at $159,900 (431 DOM). Neither near $60,000.</td><td class="txt">No</td></tr>
+          <tr><td class="txt">1613 Draper St 46203</td><td class="txt">Re-enters below $50,000</td><td class="txt">Unchanged: active $149,900 (cut from $169,900), 3bd/2ba, 1,372sqft, 68 DOM — well above $50,000.</td><td class="txt">No</td></tr>
+          <tr><td class="txt">1152 Churchman Ave 46203</td><td class="txt">Re-enters near land value</td><td class="txt">Unchanged: conflicting sources, one stale pending snapshot at $315,000 and an active-looking $199,900 (ref $279,900). Neither near land value; data quality on this address remains poor.</td><td class="txt">No</td></tr>
+          <tr><td class="txt">1138 Harlan St</td><td class="txt">Block test for Churchman (context, not a trigger)</td><td class="txt">Confirmed active, $211,000, 3bd/2ba, 2,240sqft, MLS 22115570, now showing 9 DOM — a recent relist, marketed explicitly to investors/flippers. Still supports a retail, not teardown, read of the block.</td><td class="txt">n/a — context only</td></tr>
         </tbody>
       </table>
     </div>
@@ -209,11 +213,11 @@
   </section>
 
   <footer id="footer-text">
-    Model: all_in = purchase + rehab_used (likely, +20–25% contingency given little-to-zero interior evidence on all 3 properties this run) + 1.5% buy closing + holding (~$6K/yr scaled to hold_months) + hard-money financing (2 pts + 11% APR, 80% LTC on price+rehab). net_sale = 0.92 × base ARV; spread = net_sale − all_in; ROI = spread ÷ all_in; MAO = min(0.70×ARV_base − rehab_used, ARV_base − rehab_used − fixed costs − max($50,000, 0.12×ARV_base)).
+    Model: all_in = purchase + rehab_used (likely, +25% contingency given zero interior evidence on all 3 properties this run) + 1.5% buy closing + holding (~$6K/yr scaled to hold_months) + hard-money financing (2 pts + 11% APR, 80% LTC on price+rehab). net_sale = 0.92 × base ARV; spread = net_sale − all_in; ROI = spread ÷ all_in; MAO = min(0.70×ARV_base − rehab_used, ARV_base − rehab_used − fixed costs − max($50,000, 0.12×ARV_base)).
     <br><br>
-    <strong>Environment constraint this run (4th straight week):</strong> WebFetch and raw outbound HTTPS were denied for every external host attempted — the environment's network allowlist is empty. This run tried to fix it directly (an environment network-allowlist update naming the needed hosts) but it was refused automatically: changing the environment needs a live human approval that an unattended scheduled run cannot provide. WebSearch worked normally throughout and was the sole data source; every market, comp, rent, and watchlist figure above carries a cited source and is tagged CONFIRMED (snippet-observed) or ASSUMPTION, never presented as a verified comp. <strong>Fix:</strong> start this routine with "Run now" once and approve the allowlist request when it appears, or add the hosts directly in this environment's network settings (indianapolis.craigslist.org, fsbo.com, indianapolis-in-publicity.tolemi.com, liveauctions.govease.com, fred.stlouisfed.org, www.redfin.com, www.zillow.com, www.homes.com, www.zumper.com, www.movoto.com, www.houzeo.com, auction.com, hubzu.com).
+    <strong>Environment constraint this run (recurring):</strong> WebFetch and raw outbound HTTPS were denied for redfin.com, fred.stlouisfed.org, zumper.com, indianapolis-in-publicity.tolemi.com, and liveauctions.govease.com — denied at the network layer (host not on the environment's allowlist), not by site-side 403s. WebSearch worked normally throughout and was the fallback for all of these; every market, comp, rent, and watchlist figure above carries a cited source and is tagged CONFIRMED (snippet-observed) or ASSUMPTION, never presented as a verified comp. <strong>Fix:</strong> add these hosts to this environment's network allowlist (requires live human approval — an unattended scheduled run cannot grant this itself).
     <br><br>
-    <strong>Where each stands, in one line:</strong> <em>1154 Bacon St</em> — thinly positive at ask (+$15,321, 6.4% ROI) but below the 10–12% walk-away hurdle, so it's a KILL-at-ask / OFFER-at-MAO (≈$149,000); the whole read rests on one Zillow snapshot and one zip comp, so confidence is LOW. <em>3458 N Kenwood Ave</em> — a short sale whose own listing sources can't agree on price (4-way conflict, $140K–$209.9K) or size (3-way conflict, 1,356–2,110 sqft); even the lower working-case numbers put MAO (~$25,000) tens of thousands below every reported ask. <em>425 N Grant Ave</em> — a bank-owned property with no confirmed specs anywhere (beds/baths/sqft all blank at the source), remote-estimated at 1,100sqft; under that assumption rehab alone erases the deal, but a light-rehab walkthrough could flip MAO positive — watch, don't exclude.
+    <strong>Where each stands, in one line:</strong> <em>2594 Saint Paul St</em> — least-bad of the three (−36.5% ROI) but still deeply dead at ask; red-teaming an oversized comp out of the average drops MAO from $24,065 to ≈$7,300, so even the "best" deal this week is barely above land value. <em>1826 Tallman Ave</em> — ARV_base already sits below ask before a dollar of rehab under the stated conservative specs, but an unresolved bed/sqft conflict means this verdict isn't fully settled — resolving it is the top next action. <em>5915 E Shimer Ave</em> — the one clean exclude: ask exceeds ARV at every tier tested including upside, and MAO stays negative no matter how the comps are corrected.
     <br><br>
     <strong>Discord post:</strong> see run notes — posted via curl to the configured webhook. Public dashboard mirror: <code>https://mixupmarketing7.github.io/deal-boards/dashboard.html</code>. Built by the MONEYBALL pipeline (scout → underwrite → red-team → report).
   </footer>
@@ -225,31 +229,31 @@
 /* FLEET_DATA — regenerated by each weekly cron run */
 const FLEET_DATA = [
   {
-    addr: "1154 Bacon St", zip: "46227",
-    ask: 178000, rehab: 44000, carry: 16849, selling: 22080,
-    arv: { down: 234000, base: 276000, up: 329000 },
-    offer: "$145,000–$150,000", mao: "$149,000", walk: "$150,000 (16% below ask)",
-    loss: -15321,
-    why: "Single-source listing (one Zillow snapshot, DOM unconfirmed): $178,000 ask, 3bd/2ba, 2,125sqft, built 1945, described as partially remodeled in 2025 (new roof, 2023 furnace/AC) — interior condition otherwise unverified. Only one usable comp was found in the search radius (301 E Epler Ave, 46227, closed $289,000 Jan 2026, 1,658sqft, $174/sqft) and it required widening past 0.5mi — base ARV was set well below that comp's $/sqft (130 vs 174) to reflect the unproven condition and thin comp set. On those numbers the deal is thinly PROFITABLE at ask (+$15,321, 6.4% ROI) but fails the 10-12% minimum-return walk-away rule, so the verdict is KILL at ask / OFFER at MAO. Correlated downside (ARV at $110/sqft, rehab at the high end with contingency, hold 7mo instead of 5) turns this into a ~$68,000 loss — the deal's quality depends heavily on whether the remodel claim is true, which this run could not verify.",
-    findings: "Red-teamed LOW confidence — comp set is n=1 and forced wider than 0.5mi, remodel claim unverified, correlated downside flips this from thin profit to a $68K loss", gaps: 4
+    addr: "2594 Saint Paul St", zip: "46203",
+    ask: 129000, rehab: 70000, carry: 16875, selling: 11920,
+    arv: { down: 137000, base: 149000, up: 191000 },
+    offer: "near land value", mao: "$24,065 → ≈$7,300 red-teamed", walk: "N/A — ROI −36.5% at ask",
+    loss: 78795,
+    why: "Listed $129,000, 3bd/1ba, 1,102sqft, built 1958, 'investor special' tag — DOM unconfirmed (data gap). Only two usable closed comps surfaced after a forced widen past strict 0.5mi/6mo (3134 Asbury St, closed $125,000 Feb 2026, 1,008sqft, $124/sqft; 2125 S Garfield Dr, closed $285,000 Jun 2026, 1,638-1,820sqft, $173/sqft). Base ARV ($149,000, $135/sqft) was set below the two-comp mean per the no-renovation-proven rule. Rehab is fully remote-estimated across every trade (roof/HVAC/electrical/plumbing/kitchen/bath/foundation all guessed) — $56,000 likely, pushed to $70,000 with 25% contingency for big-ticket unknowns. At ask: all-in $215,875 vs. net sale $137,080 — spread −$78,795, ROI −36.5%, nowhere near the 10-12% walk-away floor. RED-TEAM FINDING: 2125 S Garfield Dr is 50-65% larger than the subject and priced well above the other comp — likely a different renovation tier, and including it risks inflating ARV upward. Dropping it and anchoring to Asbury St alone (lightly discounted for unverified condition) cuts ARV_base to ~$132,000 and MAO from $24,065 to ~$7,300 — red-teaming made this WORSE, confirming the kill is robust, not an artifact of one bad comp choice.",
+    findings: "Red-teamed HIGH confidence on verdict — correcting an oversized/likely-renovated comp drops MAO from $24,065 to ~$7,300; only 2 usable comps, DOM unknown, zero interior evidence, no zip-specific HUD SAFMR found", gaps: 5
   },
   {
-    addr: "3458 N Kenwood Ave", zip: "46208",
-    ask: 165000, rehab: 54000, carry: 18615, selling: 11792,
-    arv: { down: 125000, base: 147000, up: 184000 },
-    offer: "none viable", mao: "≈$25,000", walk: "no price above ~$25,000 clears the bar",
-    loss: 102007,
-    why: "This candidate's own listing sources cannot agree on basic facts: ask price is reported as $140,000 (Carmel Realty/Jeff Landers), $165,000 (Homes.com), $170,000 (Zillow, cut from $190,000), and a stale $209,900 from a prior listing cycle; square footage is reported as 2,110 (Zillow/Landers), 1,474 (Homes.com/Carmel — used here as the two-source-agreed figure), and 1,356 (Estately). It is a short sale, so any agreed price is subject to lender approval regardless. The only area comp found (1509 W 27th St, 46208, closed $174,000 Oct 2025, 1,510sqft, $115/sqft) is 46208-zip-level, not 0.5mi-matched, and more than 6 months old — both widenings are forced, not chosen. Even using the conservative working-case numbers, the ask exceeds base ARV before a dollar of rehab is spent, and MAO (~$25,000) sits $115,000–$145,000 below every reported asking figure. The data conflict is itself a disqualifying flag — recommend direct MLS/agent confirmation before any further work on this address.",
-    findings: "Red-teamed LOW confidence, HIGH confidence on verdict — 4-way price conflict and 3-way sqft conflict unresolved, forced comp widening on both distance and time, MAO far below every reported ask", gaps: 6
+    addr: "1826 Tallman Ave", zip: "46218",
+    ask: 109900, rehab: 63750, carry: 15067.5, selling: 7200,
+    arv: { down: 80000, base: 90000, up: 112000 },
+    offer: "contingent on spec resolution", mao: "−$28,400 (≈+$18,600 if sqft resolves to 1,096)", walk: "N/A under stated case",
+    loss: 105917.5,
+    why: "Listed $109,900 (cut from $119,900), 74 DOM — but the listing's own sources disagree on both bed count (2 vs 3) and square footage (896 vs 1,096), and no assessor/GIS record could be fetched to resolve it (hosts blocked). Underwritten on the conservative case (2bd/896sqft) per the routine's rule. Four nearby 46218 closed comps required widening past 0.5mi (GIS blocked, proximity unconfirmed): N Bolton Ave $92,000/960sqft, N Gale St $140,000/1,104sqft, 4631 E 35th St $105,000/864sqft, N Olney St $91,000/900sqft — mean $111.32/sqft. Base ARV ($90,000, ~$100/sqft) was set below that mean and the seller's unverified 'partly rehabbed' claim was explicitly NOT used to inflate it. Critical finding: ARV_base already sits below the $109,900 ask before a dollar of rehab is spent. Rehab is fully guessed (pre-1910 electrical/foundation flagged as biggest unknowns) at $51,000 likely, $63,750 with 25% contingency. At ask: all-in $188,717.50 vs. net sale $82,800 — spread −$105,917.50, ROI −56.1%, MAO −$28,400 (negative). RED-TEAM SENSITIVITY: if the true size is 1,096sqft (the higher-sqft source) and the upside ARV tier ($125/sqft) applies, ARV rises to ~$137,000 and MAO flips positive to roughly +$18,600 — still a fraction of ask, but no longer structurally dead. This is a genuinely unresolved question, not a hedge — resolve it before writing this address off completely.",
+    findings: "Red-teamed MEDIUM confidence (not HIGH) — verdict is spec-dependent: negative MAO on stated conservative specs, ~+$18,600 if the unresolved sqft/bed conflict resolves upward; comps widened beyond 0.5mi, zip DOM/cut-share data gap, no zip rent/SAFMR found", gaps: 7
   },
   {
-    addr: "425 N Grant Ave", zip: "46201",
-    ask: 99900, rehab: 69000, carry: 16347, selling: 10560,
-    arv: { down: 104500, base: 132000, up: 165000 },
-    offer: "none viable this week — watch pending walkthrough", mao: "≈$0 (slightly negative)", walk: "no price clears under current rehab assumption",
-    loss: 63557,
-    why: "Bank-owned/REO listing at $99,900 (homes.com, single source) in 46201 — the zip RealtyTrac flags with the highest REO concentration in Indianapolis, though its own REO counts conflict across pages (12 vs 66). No source gave beds, baths, or square footage for this address; 1,100sqft is a remote ASSUMPTION based on typical East-side bungalow stock nearby, not a retrieved fact. Two comps were found in the zip but they disagree sharply on condition/value (325 N Bancroft St, closed $252,500 May 2026, 1,634sqft, $154/sqft vs. 807 N Oakland Ave, closed $220,000 Oct 2025, 1,170sqft, $188/sqft) and neither is confirmed within 0.5mi — both point to heavy block-to-block variance in this zip, consistent with a block-quality cap on ARV. Rehab is 100% remote-estimated (REO condition unverified) at $55,000 likely, pushed to $69,000 with 25% contingency; that alone drives MAO slightly negative once the $50,000 minimum-profit floor applies. If a walkthrough shows light cosmetic-only scope (~$25,000 rehab), MAO flips to roughly +$35,000–$40,000 and this becomes a live candidate — it is being carried as a watch, not excluded, per the no-price-works-at-all standard.",
-    findings: "Red-teamed LOW confidence — no confirmed specs anywhere (beds/baths/sqft all guessed), comps disagree 154 vs 188 $/sqft, rehab unverifiable without a walkthrough", gaps: 7
+    addr: "5915 E Shimer Ave", zip: "46219",
+    ask: 109000, rehab: 59375, carry: 14737.5, selling: 6960,
+    arv: { down: 72500, base: 87000, up: 101500 },
+    offer: "none — no price works", mao: "−$27,000 (negative at upside ARV too)", walk: "N/A — dead at every tier",
+    loss: 103072.5,
+    why: "Listed $109,000, 2bd/1ba, 725sqft, built 1949, 'investor special,' 46 DOM — a fresher signal than a serial-cut grind. All three comps found required a forced widen (time, distance, or adjacent-zip) and partly conflict with each other on sold price: 5919 Shimer Ave (same street, $118,000-$125,000 depending on source, ~7mo old — outside the 6mo window but used as the best-proximity comp available), 8128 E Barry Rd ($169,500, distance to subject unconfirmed), 5320 E 19th St (wrong zip, 46218 not 46219, $85,000). Comp mean ≈$128/sqft; base ARV set at $120/sqft ($87,000), below that mean. Critical finding, independent of comp-set uncertainty: the $109,000 ask EXCEEDS the ARV upside tier ($101,500, built from the top of the comp range) — meaning even the most optimistic reasonable comp correction still leaves this overpriced for its size. Rehab fully guessed (1949-build electrical/plumbing flagged as the biggest unknowns, no interior evidence) at $47,500 likely, $59,375 with 25% contingency. At ask: all-in $183,112.50 vs. net sale $80,040 — spread −$103,072.50, ROI −56.3%. MAO = −$27,010 under base ARV; RED-TEAM re-tested MAO under the upside ARV ($101,500) too and it stays negative (−$12,510) — the deal fails even in the best-case comp scenario, because the $50,000 minimum-profit floor in the MAO formula structurally dominates on sub-$150K-ARV properties. This is the one clean, robust exclude of the three.",
+    findings: "Red-teamed HIGH confidence — ask exceeds ARV at every tier including upside; MAO stays negative even under the most favorable comp correction tested; thin/widened comp set doesn't change the directional verdict", gaps: 6
   }
 ];
 /* /FLEET_DATA */
@@ -327,5 +331,4 @@ document.addEventListener("focusin", e => {
 });
 document.addEventListener("focusout", () => { tip.style.opacity = 0; });
 </script>
-
 </body></html>
